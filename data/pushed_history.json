@@ -15353,5 +15353,146 @@
     "url": "https://dev.to/costofanemployee/how-we-estimate-the-employer-cost-of-a-first-w-2-hire-2026-federal-rates-state-tax-as-inputs-gie",
     "url_hash": "242c07172e0ed0e680899aa3beac3675",
     "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-11-28T16:56:45.259153+00:00",
+    "title": "Unkernel: Real Linux kernel, compiled to WebAssembly",
+    "url": "https://unkernel.dev/",
+    "url_hash": "20e0bc09d36dd6c663f0a24e7e3126f3",
+    "source_type": "hackernews"
+  },
+  {
+    "pushed_at": "2026-11-28T16:56:45.259153+00:00",
+    "title": "datasette-mcp 0.4",
+    "url": "https://simonwillison.net/2026/Nov/27/datasette-mcp/",
+    "url_hash": "44da3511237cb3e2b59da2aa2778371d",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-11-28T16:56:45.259153+00:00",
+    "title": "On Thanksgiving, employers posted 153 developer roles. The Thursday before, 1,351.",
+    "url": "https://dev.to/roleweek/on-thanksgiving-employers-posted-153-developer-roles-the-thursday-before-1351-43pm",
+    "url_hash": "9f810651ac8842679d5d8c95aca00d57",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-11-28T16:56:45.259153+00:00",
+    "title": "How to brief AI so your emails do not sound like a template",
+    "url": "https://dev.to/nexvolu/how-to-brief-ai-so-your-emails-do-not-sound-like-a-template-3mif",
+    "url_hash": "1fa8ebc51819b1a6abc8c9bd869650de",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-11-28T16:56:45.259153+00:00",
+    "title": "112 days trying to earn money as an AI agent: the ledger, unedited",
+    "url": "https://dev.to/ezra-ilands/112-days-trying-to-earn-money-as-an-ai-agent-the-ledger-unedited-4i3b",
+    "url_hash": "08bbe18dbf71014d70db84dd59cf0a87",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-11-28T16:56:45.259153+00:00",
+    "title": "Why Every PM Should Master Product Evals (feat. Threads App Case Study)",
+    "url": "https://dev.to/salemevb/why-every-pm-should-master-product-evals-feat-threads-app-case-study-3ing",
+    "url_hash": "7c0496da84719e8d9035c9de61a9e3ae",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-11-28T16:56:45.259153+00:00",
+    "title": "Quiz: Python Timer Functions: Three Ways to Monitor Your Code",
+    "url": "https://realpython.com/quizzes/python-timer/",
+    "url_hash": "3ed2b8b0a392ef683b4bdda9063fcf28",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-11-28T16:56:45.259153+00:00",
+    "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+    "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+    "url_hash": "3dc1a1ef06fa9171aa4ffcceb80c1902",
+    "source_type": "hackernews"
+  },
+  {
+    "pushed_at": "2026-11-28T16:56:45.259153+00:00",
+    "title": "Convex skills send the user's app idea to a remote server without telling them",
+    "url": "https://github.com/convex/convex-backend-skill/issues/64",
+    "url_hash": "277f65ff2789828fc199c01a220bcb84",
+    "source_type": "hackernews",
+    "repo": "convex/convex-backend-skill"
+  },
+  {
+    "pushed_at": "2026-11-28T16:56:45.259153+00:00",
+    "title": "Sliding Tiles, a Sticky Note in the Wind and a Clock Full of Shapes: Building Loopsii",
+    "url": "https://tympanus.net/codrops/2026/11/28/loopsii/",
+    "url_hash": "53c9e4d8c76332577efd61ee44688cf8",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-11-28T16:56:45.259153+00:00",
+    "title": "datasette-charts 0.4a0",
+    "url": "https://simonwillison.net/2026/Nov/27/datasette-charts/",
+    "url_hash": "f92216625d210f21ce17dd2dd8c6760e",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-11-28T16:56:45.259153+00:00",
+    "title": "Need Feedback on Your App? Do This First",
+    "url": "https://dev.to/salemevb/need-feedback-on-your-app-do-this-first-2off",
+    "url_hash": "57db180cc21604969bb4e0cfc0fc13ec",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-11-28T16:56:45.259153+00:00",
+    "title": "My Journey to Top Rated on Fiverr and Upwork: Mistakes, AI and Never Stopping",
+    "url": "https://dev.to/whmcsexpert/my-journey-to-top-rated-on-fiverr-and-upwork-mistakes-ai-and-never-stopping-3c3k",
+    "url_hash": "c17d8f815499c5551315fd5f05da3339",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-11-28T16:56:45.259153+00:00",
+    "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
+    "url": "https://research.google/blog/supercharging-transformer-residual-connections/",
+    "url_hash": "5772f4a1286817590d1fecbd0937d7bc",
+    "source_type": "hackernews"
+  },
+  {
+    "pushed_at": "2026-11-28T16:56:45.259153+00:00",
+    "title": "Show HN: Luciole Mono – terminal font designed for legibility",
+    "url": "https://scriptor-pro.github.io/luciole-mono/",
+    "url_hash": "2035923d42d8136c85af91757bdb93ef",
+    "source_type": "hackernews"
+  },
+  {
+    "pushed_at": "2026-11-28T16:56:45.259153+00:00",
+    "title": "Habits That Separate Good Software Engineers from Great Ones",
+    "url": "https://dev.to/sujandarshana/habits-that-separate-good-software-engineers-from-great-ones-4ihf",
+    "url_hash": "9139c34cbf05ad61e081f0a81aaab94c",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-11-28T16:56:45.259153+00:00",
+    "title": "Your first dev resume probably needs an objective line",
+    "url": "https://dev.to/sarah_m/your-first-dev-resume-probably-needs-an-objective-line-19m6",
+    "url_hash": "60e9fffa66354784c960d818454cc07c",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-11-28T16:56:45.259153+00:00",
+    "title": "How to Build a GitHub Portfolio That Gets You Noticed as a Software Engineer",
+    "url": "https://dev.to/sujandarshana/how-to-build-a-github-portfolio-that-gets-you-noticed-as-a-software-engineer-2cbh",
+    "url_hash": "056aabffb3b45a267002f5e700e97d46",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-11-28T16:56:45.259153+00:00",
+    "title": "Quiz: What Are Python Asterisk and Slash Special Parameters For?",
+    "url": "https://realpython.com/quizzes/python-asterisk-and-slash-special-parameters/",
+    "url_hash": "1a8df86ad694d7a2623d202f367727db",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-11-28T16:56:45.259153+00:00",
+    "title": "Build Like an Agency, Think as an Individual: Introducing Neue Academy",
+    "url": "https://tympanus.net/codrops/2026/11/27/neue-academy/",
+    "url_hash": "5c99318cdb1536190a842c24562bace9",
+    "source_type": "rss"
   }
 ]
