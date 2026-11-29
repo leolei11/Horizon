@@ -15494,5 +15494,148 @@
     "url": "https://tympanus.net/codrops/2026/11/27/neue-academy/",
     "url_hash": "5c99318cdb1536190a842c24562bace9",
     "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-11-29T16:59:29.183298+00:00",
+    "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+    "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+    "url_hash": "914adc758fd7021bc0b25f65a07c2cba",
+    "source_type": "hackernews",
+    "repo": "google-antigravity/antigravity-cli"
+  },
+  {
+    "pushed_at": "2026-11-29T16:59:29.183298+00:00",
+    "title": "Show HN: I made a tiny live replica of SFO",
+    "url": "https://tinysfo.com/",
+    "url_hash": "e0791aaa878fed8d89133eab97aab5d8",
+    "source_type": "hackernews"
+  },
+  {
+    "pushed_at": "2026-11-29T16:59:29.183298+00:00",
+    "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+    "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+    "url_hash": "d6727f44258b3e40d055ffafefe2c7a3",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-11-29T16:59:29.183298+00:00",
+    "title": "PocketBase has moved off GitHub",
+    "url": "https://github.com/pocketbase/pocketbase/issues/7872",
+    "url_hash": "49dd66cd5806d279c6076f81e379db94",
+    "source_type": "hackernews",
+    "repo": "pocketbase/pocketbase"
+  },
+  {
+    "pushed_at": "2026-11-29T16:59:29.183298+00:00",
+    "title": "datasette-charts-pie 0.1a0",
+    "url": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie/",
+    "url_hash": "0d0081f1ea962af8380bfd07d6dce2c3",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-11-29T16:59:29.183298+00:00",
+    "title": "Introducing Sadhana Prep – A Smarter Way to Prepare for Interviews",
+    "url": "https://dev.to/saimanikanta_0e15b4fd738f/introducing-sadhana-prep-a-smarter-way-to-prepare-for-interviews-4jnc",
+    "url_hash": "0692ac5aea4dfb3b64074bc2bb2c043c",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-11-29T16:59:29.183298+00:00",
+    "title": "How I Actually Use AI in My Quantity Surveying Work",
+    "url": "https://dev.to/techcurrents_qs/how-i-actually-use-ai-in-my-quantity-surveying-work-1ajm",
+    "url_hash": "bdf6846f00035500089acd0f3ad30e83",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-11-29T16:59:29.183298+00:00",
+    "title": "An exhaustive review of design tool hover areas",
+    "url": "https://tldraw.dev/blog/a-review-of-design-tool-hover-areas",
+    "url_hash": "9ae75ec39219d89007f86f54a879a172",
+    "source_type": "hackernews"
+  },
+  {
+    "pushed_at": "2026-11-29T16:59:29.183298+00:00",
+    "title": "Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan",
+    "url": "https://adamgreenough.net/blog/wordpress-php-versions/",
+    "url_hash": "cd6febe68785fd1c88a378ed2dad4060",
+    "source_type": "hackernews"
+  },
+  {
+    "pushed_at": "2026-11-29T16:59:29.183298+00:00",
+    "title": "GitHub 经典名库: labuladong/fucking-algorithm (⭐️ 136105)",
+    "url": "https://github.com/labuladong/fucking-algorithm",
+    "url_hash": "3e3a558aeb5b86fdcd849787d812a7e5",
+    "source_type": "github",
+    "repo": "labuladong/fucking-algorithm"
+  },
+  {
+    "pushed_at": "2026-11-29T16:59:29.183298+00:00",
+    "title": "Web3 Marketing Jobs: Salary, Skills & How to Get Hired (2026)",
+    "url": "https://dev.to/maneki_jobs/web3-marketing-jobs-salary-skills-how-to-get-hired-2026-33g0",
+    "url_hash": "c38aa53c59f1db11d8a5c0492f1fb253",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-11-29T16:59:29.183298+00:00",
+    "title": "Tech Layoffs in 2026: What the Open Data Actually Shows",
+    "url": "https://dev.to/den0011/tech-layoffs-in-2026-what-the-open-data-actually-shows-4gki",
+    "url_hash": "e781d6aaa5cc7c1029e1bef6d3cc25bb",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-11-29T16:59:29.183298+00:00",
+    "title": "Attention Kmart shoppers – music played over the store PA",
+    "url": "https://www.attentionshoppers.net/",
+    "url_hash": "eaa5294b028a8652f83bb98478a92fb5",
+    "source_type": "hackernews"
+  },
+  {
+    "pushed_at": "2026-11-29T16:59:29.183298+00:00",
+    "title": "Cinco habilidades para fortalecer a carreira em tecnologia em 2027",
+    "url": "https://dev.to/guiadeti/cinco-habilidades-para-fortalecer-a-carreira-em-tecnologia-em-2027-57ge",
+    "url_hash": "aaa093575aec289cd2fcdda0730bdc0d",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-11-29T16:59:29.183298+00:00",
+    "title": "Growing as a Data Engineer: Lessons Beyond Writing Code",
+    "url": "https://dev.to/s_bisera/growing-as-a-data-engineer-lessons-beyond-writing-code-2lek",
+    "url_hash": "0083d6bfc9339968bc5d5678bfb62a87",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-11-29T16:59:29.183298+00:00",
+    "title": "Gmail \"Send as\" ends January 2027",
+    "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+    "url_hash": "6cd974416386243ad85c5ed5f078d3fc",
+    "source_type": "hackernews"
+  },
+  {
+    "pushed_at": "2026-11-29T16:59:29.183298+00:00",
+    "title": "Quiz: What Are Python Wheels and Why Should You Care?",
+    "url": "https://realpython.com/quizzes/python-wheels/",
+    "url_hash": "1517e366f7a28c2fd9b5b10c566287ee",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-11-29T16:59:29.183298+00:00",
+    "title": "Why the People You Just Met Liked You More Than You Think",
+    "url": "https://dev.to/sergheipogor/why-the-people-you-just-met-liked-you-more-than-you-think-1i80",
+    "url_hash": "e6e102b4704218e7bb8fac794da20b4b",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-11-29T16:59:29.183298+00:00",
+    "title": "Vagas de TI no Brasil: Google, Meta, Amazon, Microsoft e Oracle",
+    "url": "https://dev.to/guiadeti/vagas-de-ti-no-brasil-google-meta-amazon-microsoft-e-oracle-o20",
+    "url_hash": "cbbf4c40145bcce9c12debac54330c29",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-11-29T16:59:29.183298+00:00",
+    "title": "ITIL Foundation (Version 5) Study Guide (2026): 5 Scenario Traps and a Focused Study Loop",
+    "url": "https://dev.to/candicerts/itil-foundation-version-5-study-guide-2026-5-scenario-traps-and-a-focused-study-loop-olg",
+    "url_hash": "d826c17e3f75430bb4573ff973c5809c",
+    "source_type": "rss"
   }
 ]
