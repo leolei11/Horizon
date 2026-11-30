@@ -15637,5 +15637,146 @@
     "url": "https://dev.to/candicerts/itil-foundation-version-5-study-guide-2026-5-scenario-traps-and-a-focused-study-loop-olg",
     "url_hash": "d826c17e3f75430bb4573ff973c5809c",
     "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-11-30T21:29:11.244802+00:00",
+    "title": "I Built a Free Tool That Roasts Your GitHub Profile (and Tells You How to Fix It)",
+    "url": "https://dev.to/imahsan71/i-built-a-free-tool-that-roasts-your-github-profile-and-tells-you-how-to-fix-it-4bf4",
+    "url_hash": "c837e8b0409e180f888635636e5df0e1",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-11-30T21:29:11.244802+00:00",
+    "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+    "url": "https://huggingface.co/blog/allenai/olmicro",
+    "url_hash": "7365b8926bbbe4080e8fcdce65c54fb1",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-11-30T21:29:11.244802+00:00",
+    "title": "A Year with AI: 25 days of lessons from building with AI agents, an advent calendar from Japan",
+    "url": "https://dev.to/aws-builders/a-year-with-ai-25-days-of-lessons-from-building-with-ai-agents-an-advent-calendar-from-japan-2ic4",
+    "url_hash": "e68da23cc8dd1a08ca28040766b15954",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-11-30T21:29:11.244802+00:00",
+    "title": "Netomi unlocks the agentic web for the enterprise",
+    "url": "https://openai.com/business/customer-stories/netomi-2026",
+    "url_hash": "918119b97d22407d5faae1306d4e4ee5",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-11-30T21:29:11.244802+00:00",
+    "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+    "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+    "url_hash": "25f144e0fb244a55b866cc3c1f4b03a5",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-11-30T21:29:11.244802+00:00",
+    "title": "又有九家大公司一个晚上加入招聘板，其中四家公开了薪资",
+    "url": "https://dev.to/bill_zuo_921a4a2d393c9d32/you-you-jiu-jia-da-gong-si-ge-wan-shang-jia-ru-zhao-pin-ban-qi-zhong-si-jia-gong-kai-liao-xin-zi-55a9",
+    "url_hash": "b28bf2bdea51808f7ac707d53866394a",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-11-30T21:29:11.244802+00:00",
+    "title": "A Visual Guide to Agent Harnesses",
+    "url": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses",
+    "url_hash": "a81b734354da832d197911690a5963a2",
+    "source_type": "hackernews"
+  },
+  {
+    "pushed_at": "2026-11-30T21:29:11.244802+00:00",
+    "title": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
+    "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
+    "url_hash": "c10cf406efbc4864e63f1b558019b7a8",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-11-30T21:29:11.244802+00:00",
+    "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+    "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+    "url_hash": "421841b9f134c1a71cdd8382f9c8404a",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-11-30T21:29:11.244802+00:00",
+    "title": "DVA-C03 starts today: what changed for the AWS Developer exam",
+    "url": "https://dev.to/jamiebdavis/dva-c03-starts-today-what-changed-for-the-aws-developer-exam-4cpe",
+    "url_hash": "169c06141f06f1d590f636df2aba2431",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-11-30T21:29:11.244802+00:00",
+    "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
+    "url": "https://github.com/QuixiAI/nvdriver",
+    "url_hash": "e57e928bc3d250c3b298e359230451a1",
+    "source_type": "hackernews",
+    "repo": "quixiai/nvdriver"
+  },
+  {
+    "pushed_at": "2026-11-30T21:29:11.244802+00:00",
+    "title": "DoorDash reduced LLM search costs by 98% without losing accuracy",
+    "url": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/",
+    "url_hash": "491492bad06aec519c45eace16c9d58b",
+    "source_type": "hackernews"
+  },
+  {
+    "pushed_at": "2026-11-30T21:29:11.244802+00:00",
+    "title": "Roc version 0.1.0, eight years in the making",
+    "url": "https://rtfeldman.com/roc-0.1.0",
+    "url_hash": "2cbe99a8401724ae2b0c46f9a2febcdf",
+    "source_type": "hackernews"
+  },
+  {
+    "pushed_at": "2026-11-30T21:29:11.244802+00:00",
+    "title": "Uncovering Hidden TCP Throttling in the Linux Kernel",
+    "url": "https://www.cdn77.com/blog/debugging-nginx-linux-contribution",
+    "url_hash": "2e6250d568cae778418123b2457968a6",
+    "source_type": "hackernews"
+  },
+  {
+    "pushed_at": "2026-11-30T21:29:11.244802+00:00",
+    "title": "CSS timeline-scope: One Scroll, Multiple Carousels",
+    "url": "https://css-tricks.com/css-timeline-scope-multiple-carousels/",
+    "url_hash": "b7c6bcfa774e736cd334583deaecf790",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-11-30T21:29:11.244802+00:00",
+    "title": "Airbnb’s Same-Day Bug Fix Pipeline for Prod LLMs",
+    "url": "https://blog.bytebytego.com/p/airbnbs-same-day-bug-fix-pipeline",
+    "url_hash": "e2f26f31f0060ca20dd42eed27482bd4",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-11-30T21:29:11.244802+00:00",
+    "title": "Generating Python Tests With AI: A Suite You Can Trust",
+    "url": "https://realpython.com/ai-python-test-generation/",
+    "url_hash": "9cf1b2131a6953e79d07f37ff4a423e5",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-11-30T21:29:11.244802+00:00",
+    "title": "sqlite-utils 4.2.2",
+    "url": "https://simonwillison.net/2026/Nov/29/sqlite-utils/",
+    "url_hash": "4d340a5ea1ef47477fea3c0f9e5ba2ef",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-11-30T21:29:11.244802+00:00",
+    "title": "Google Play Trader Status Shows Your Home Address. How to Hide It by Feb 1",
+    "url": "https://dev.to/alanwest/google-play-trader-status-shows-your-home-address-how-to-hide-it-by-feb-1-20i2",
+    "url_hash": "911c617f05dfb25478b6a6c63f4962ba",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-11-30T21:29:11.244802+00:00",
+    "title": "AI Product Manager Salary: Research the Level Your Evidence Supports, Not a Single Headline Number",
+    "url": "https://dev.to/jay_offerku/ai-product-manager-salary-research-the-level-your-evidence-supports-not-a-single-headline-number-4n5e",
+    "url_hash": "a1deeff41adf3406679c9d764d33575b",
+    "source_type": "rss"
   }
 ]
