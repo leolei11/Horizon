@@ -15778,5 +15778,145 @@
     "url": "https://dev.to/jay_offerku/ai-product-manager-salary-research-the-level-your-evidence-supports-not-a-single-headline-number-4n5e",
     "url_hash": "a1deeff41adf3406679c9d764d33575b",
     "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-02T05:50:53.578800+00:00",
+    "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+    "url": "https://www.aboutamazon.com/amazon-ergo",
+    "url_hash": "8d05515c5ba37a78bf573fca87b89b2a",
+    "source_type": "hackernews"
+  },
+  {
+    "pushed_at": "2026-12-02T05:50:53.578800+00:00",
+    "title": "Fate Likes Repetitions: Turning Borges into Short Archive Films with an AI Agent",
+    "url": "https://tympanus.net/codrops/2026/12/01/borges-archive-films-ai-agent/",
+    "url_hash": "1e5f55ae0a3d2993b3b8d61142069920",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-02T05:50:53.578800+00:00",
+    "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+    "url": "https://huggingface.co/blog/allenai/dr-tulu2",
+    "url_hash": "b7ddbf9e86955101f0d790cebf60a8cc",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-02T05:50:53.578800+00:00",
+    "title": "Free ATS Resume Builders Compared (2026 Guide)",
+    "url": "https://dev.to/alldonetools/free-ats-resume-builders-compared-2026-guide-241d",
+    "url_hash": "bb37bea5fe5d482acadc14742bdff92f",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-02T05:50:53.578800+00:00",
+    "title": "How Free AI Tools Can Help You Find a Job Faster in 2026",
+    "url": "https://dev.to/muthasif_khan_76c5a316563/how-free-ai-tools-can-help-you-find-a-job-faster-in-2026-323e",
+    "url_hash": "14dd8de0b56a2a3363b3929580ab42f2",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-02T05:50:53.578800+00:00",
+    "title": "How Pinterest Built LLM-Powered Search in 20 Languages With Minimal Training",
+    "url": "https://blog.bytebytego.com/p/how-pinterest-built-llm-powered-search",
+    "url_hash": "b8cc796212d55eae21315658e5751c1d",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-02T05:50:53.578800+00:00",
+    "title": "AT Protocol: The Spaces Public Beta is Now Live",
+    "url": "https://simonwillison.net/2026/Dec/1/at-protocol-spaces/",
+    "url_hash": "db43769993f546763ae048e0f185d9c2",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-02T05:50:53.578800+00:00",
+    "title": "ty 1.0",
+    "url": "https://simonwillison.net/2026/Dec/1/ty/",
+    "url_hash": "7aaa74bb22efbd037d61ad487838a91a",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-02T05:50:53.578800+00:00",
+    "title": "OpenMono: The open-source mono font",
+    "url": "https://openmono.com/",
+    "url_hash": "eba7ad80709d04fcbbcf2ed41c8deb2d",
+    "source_type": "hackernews"
+  },
+  {
+    "pushed_at": "2026-12-02T05:50:53.578800+00:00",
+    "title": "Creating Beveled Corners with “corner-shape”",
+    "url": "https://www.joshwcomeau.com/css/bevel-corners/",
+    "url_hash": "be4cdcbacbbd28fa7aa251da3a6b61fb",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-02T05:50:53.578800+00:00",
+    "title": "alpha()",
+    "url": "https://css-tricks.com/almanac/functions/a/alpha/",
+    "url_hash": "99b4113f82f4f724d9fe1979af38ded0",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-02T05:50:53.578800+00:00",
+    "title": "Plotting Declarative Charts With Altair",
+    "url": "https://realpython.com/courses/plotting-declarative-charts-with-altair/",
+    "url_hash": "d83d88077c0be490775b907f2e2b5c8a",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-02T05:50:53.578800+00:00",
+    "title": "Quiz: Generating Python Tests With AI: A Suite You Can Trust",
+    "url": "https://realpython.com/quizzes/ai-python-test-generation/",
+    "url_hash": "3caeee8d9a6495ed219d63753b117967",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-02T05:50:53.578800+00:00",
+    "title": "Learn Cybersecurity for Back End Developers",
+    "url": "https://www.freecodecamp.org/news/learn-cybersecurity-for-back-end-developers/",
+    "url_hash": "f7bf369f5936fe1ccb94bef1f69008d1",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-02T05:50:53.578800+00:00",
+    "title": "How to Build a Production-Ready Authentication & Authorization System with Angular and NestJS",
+    "url": "https://www.freecodecamp.org/news/how-to-build-a-production-ready-authentication-authorization-system-with-angular-and-nestjs/",
+    "url_hash": "ba6320d9bd7dfcf61ef0af69ae16afe0",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-02T05:50:53.578800+00:00",
+    "title": "datasette 1.0a45",
+    "url": "https://simonwillison.net/2026/Dec/1/datasette/",
+    "url_hash": "be3cdf1d9580d1a4c312344879e6bb11",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-02T05:50:53.578800+00:00",
+    "title": "How Freelance Developers Can Track Money Owed Without Spreadsheets",
+    "url": "https://dev.to/smartwalt/how-freelance-developers-can-track-money-owed-without-spreadsheets-3doa",
+    "url_hash": "622678582daa525dfa4afb9100469a55",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-02T05:50:53.578800+00:00",
+    "title": "datasette 1.0a46",
+    "url": "https://simonwillison.net/2026/Dec/1/datasette-2/",
+    "url_hash": "7665e47dbb5cbe05d57ae0a2051e4b93",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-02T05:50:53.578800+00:00",
+    "title": "Startup equity and big-company stability are both a bet",
+    "url": "https://dev.to/parsajiravand/startup-equity-and-big-company-stability-are-both-a-bet-2pf4",
+    "url_hash": "a215abca89ee7b0a6904c6b27b4a411e",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-02T05:50:53.578800+00:00",
+    "title": "Head of Engineering outnumbers VP of Engineering 99 to 23 in our member records",
+    "url": "https://dev.to/mariankamenistak/head-of-engineering-outnumbers-vp-of-engineering-99-to-23-in-our-member-records-2oa2",
+    "url_hash": "05ca7fbea31b2d1e3918569a10ad11df",
+    "source_type": "rss"
   }
 ]
