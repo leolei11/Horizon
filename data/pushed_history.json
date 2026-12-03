@@ -15918,5 +15918,146 @@
     "url": "https://dev.to/mariankamenistak/head-of-engineering-outnumbers-vp-of-engineering-99-to-23-in-our-member-records-2oa2",
     "url_hash": "05ca7fbea31b2d1e3918569a10ad11df",
     "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-03T10:21:15.085713+00:00",
+    "title": "Agent harnesses need their eBPF",
+    "url": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/",
+    "url_hash": "3c38ddcb2d398fc2cefda7619815c561",
+    "source_type": "hackernews"
+  },
+  {
+    "pushed_at": "2026-12-03T10:21:15.085713+00:00",
+    "title": "The end of freelance web development",
+    "url": "https://marcarea.com/weblog/2026/11/04/ai-and-me",
+    "url_hash": "fec0ae7a209f5fa028a5080e86501898",
+    "source_type": "hackernews"
+  },
+  {
+    "pushed_at": "2026-12-03T10:21:15.085713+00:00",
+    "title": "After a year of tinkering, my factory is finally running smoothly",
+    "url": "https://twitter.com/Steve_Yegge/status/2127977854944288923",
+    "url_hash": "5873263d5adfebce47b357dac303c01d",
+    "source_type": "hackernews"
+  },
+  {
+    "pushed_at": "2026-12-03T10:21:15.085713+00:00",
+    "title": "Expanded Font Fallbacks",
+    "url": "https://css-tricks.com/expanded-font-fallbacks/",
+    "url_hash": "b97a3cd98262e253038d767baf840038",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-03T10:21:15.085713+00:00",
+    "title": "How LLMs See a Picture",
+    "url": "https://blog.bytebytego.com/p/how-llms-see-a-picture",
+    "url_hash": "d7b3d3433a607b3a85da1de88f8829e7",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-03T10:21:15.085713+00:00",
+    "title": "Amazon Ergo Draws a Python Reading a Book",
+    "url": "https://realpython.com/ai-benchmark-amazon-ergo/",
+    "url_hash": "372503194684e88279fac3cec7f73386",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-03T10:21:15.085713+00:00",
+    "title": "Quiz: Build an AI Agent From Scratch in Python: The Agentic Loop",
+    "url": "https://realpython.com/quizzes/agentic-loop/",
+    "url_hash": "30a59bf8a41c10ba23f5daa9f4dcd388",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-03T10:21:15.085713+00:00",
+    "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+    "url": "https://huggingface.co/blog/allenai/molmoweb2",
+    "url_hash": "4e9c7b8fbd454bd3d65f9a32b58f7c89",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-03T10:21:15.085713+00:00",
+    "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+    "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+    "url_hash": "395ef68e91e7b3893e30e8df67b72bff",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-03T10:21:15.085713+00:00",
+    "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+    "url": "https://openai.com/business/customer-stories/godaddy",
+    "url_hash": "681a0ed62878c3423a612db01688c87f",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-03T10:21:15.085713+00:00",
+    "title": "Laravel Go",
+    "url": "https://github.com/laravel/go",
+    "url_hash": "022881abd294de2e985675a155889852",
+    "source_type": "hackernews",
+    "repo": "laravel/go"
+  },
+  {
+    "pushed_at": "2026-12-03T10:21:15.085713+00:00",
+    "title": "What the Rain Saw: A City Frozen in a Single Second, Painted Live in the Browser",
+    "url": "https://tympanus.net/codrops/2026/12/02/what-the-rain-saw/",
+    "url_hash": "213873373c153bae7fcebac60480aa2c",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-03T10:21:15.085713+00:00",
+    "title": "Python Microservices With gRPC",
+    "url": "https://realpython.com/python-microservices-grpc/",
+    "url_hash": "487ebf45c5169827b3556d7917018f29",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-03T10:21:15.085713+00:00",
+    "title": "What if Postgres worked more like SQLite?",
+    "url": "https://postgresweekly.com/issues/676",
+    "url_hash": "1cdfc86312b0526331002f8f15f79218",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-03T10:21:15.085713+00:00",
+    "title": "How to Use SQLAlchemy ORM to Work with Databases in Python",
+    "url": "https://www.freecodecamp.org/news/how-to-use-sqlalchemy-orm-to-work-with-databases-in-python/",
+    "url_hash": "276dc939c9b85366983e909fa4f5c72b",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-03T10:21:15.085713+00:00",
+    "title": "Datasette Charts: Datasette Advent Day 2",
+    "url": "https://simonwillison.net/2026/Dec/2/datasette-charts/",
+    "url_hash": "57bd6c951dcc6fc9c28d19b3f01d48a2",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-03T10:21:15.085713+00:00",
+    "title": "datasette 1.0a47",
+    "url": "https://simonwillison.net/2026/Dec/2/datasette/",
+    "url_hash": "3fe283de2026d046b5517644f7548cb4",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-03T10:21:15.085713+00:00",
+    "title": "The Rollback Take-Home: Grading an Agent's Undo Path",
+    "url": "https://dev.to/appjs_3979/the-rollback-take-home-grading-an-agents-undo-path-53hn",
+    "url_hash": "2f8114b8ad71041d9fe60dbe72747b3c",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-03T10:21:15.085713+00:00",
+    "title": "How Social Engineering Attacks work and How to Defend Against Them",
+    "url": "https://www.freecodecamp.org/news/social-engineering-attacks-developers/",
+    "url_hash": "c80f73c81f4b442d8392726086081ab8",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-03T10:21:15.085713+00:00",
+    "title": "Momentic builds software tests that adapt as products change",
+    "url": "https://openai.com/business/customer-stories/momentic",
+    "url_hash": "cda41b69358957812e7467dff9ce6e87",
+    "source_type": "rss"
   }
 ]
