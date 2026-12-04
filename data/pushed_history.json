@@ -16059,5 +16059,146 @@
     "url": "https://openai.com/business/customer-stories/momentic",
     "url_hash": "cda41b69358957812e7467dff9ce6e87",
     "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-04T17:08:21.089404+00:00",
+    "title": "GitHub Trending: anthropics/skills (⭐️ 204312)",
+    "url": "https://github.com/anthropics/skills",
+    "url_hash": "ea97e2f9b3078078e2d5191d6950ddaf",
+    "source_type": "github",
+    "repo": "anthropics/skills"
+  },
+  {
+    "pushed_at": "2026-12-04T17:08:21.089404+00:00",
+    "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+    "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+    "url_hash": "555de6079aa2e15afae8820fabf969ba",
+    "source_type": "hackernews"
+  },
+  {
+    "pushed_at": "2026-12-04T17:08:21.089404+00:00",
+    "title": "I quit big tech to build with AI",
+    "url": "https://drawsolve.com/blog/building-with-ai",
+    "url_hash": "9b38e0b54407931828b92ffc4e0cffed",
+    "source_type": "hackernews"
+  },
+  {
+    "pushed_at": "2026-12-04T17:08:21.089404+00:00",
+    "title": "Intellectual Debt After Generative AI",
+    "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+    "url_hash": "4719c581f35c2220278f227d16c8ddfe",
+    "source_type": "hackernews"
+  },
+  {
+    "pushed_at": "2026-12-04T17:08:21.089404+00:00",
+    "title": "Amazon Releases a Giant Coding AI That Anyone Can Download",
+    "url": "https://realpython.com/ai-news-weekly-2026-12-04/",
+    "url_hash": "be371fe7fa0cf18753ef3f91974911dc",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-04T17:08:21.089404+00:00",
+    "title": "How to Deploy Genkit Apps on Cloudflare Workers",
+    "url": "https://www.freecodecamp.org/news/deploy-genkit-apps-on-cloudflare-workers/",
+    "url_hash": "8e5fd8c1d56647448b1bb9906236a4b9",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-04T17:08:21.089404+00:00",
+    "title": "AI Agents for Beginners – From Architecture to a Working Sales & Lead Enrichment Agent",
+    "url": "https://www.freecodecamp.org/news/ai-agents-for-beginners-from-architecture-to-a-working-sales-lead-enrichment-agent/",
+    "url_hash": "86c35b7b71929e65a802325985d03168",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-04T17:08:21.089404+00:00",
+    "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+    "url": "https://huggingface.co/blog/allenai/molmo3",
+    "url_hash": "d88b69406a3f0a0750a003448623b985",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-04T17:08:21.089404+00:00",
+    "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+    "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+    "url_hash": "0ac63e0ae002c43420f679cc895dd461",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-04T17:08:21.089404+00:00",
+    "title": "AI Is Getting Smarter, But Who Is Teaching It?",
+    "url": "https://dev.to/prodev91/ai-is-getting-smarter-but-who-is-teaching-it-12fl",
+    "url_hash": "ea2ed91c63064341b4cf2c31c9b929e4",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-04T17:08:21.089404+00:00",
+    "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+    "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+    "url_hash": "5b481564af685e8faa2924591ce7bbe1",
+    "source_type": "hackernews"
+  },
+  {
+    "pushed_at": "2026-12-04T17:08:21.089404+00:00",
+    "title": "An OS with no threads: The Actor Model",
+    "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
+    "url_hash": "4ca4c91f737eb298bff0bdecb087b054",
+    "source_type": "hackernews"
+  },
+  {
+    "pushed_at": "2026-12-04T17:08:21.089404+00:00",
+    "title": "Rex is now available to everyone",
+    "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
+    "url_hash": "415b2476ba5337f6d01185061bcc0a62",
+    "source_type": "hackernews"
+  },
+  {
+    "pushed_at": "2026-12-04T17:08:21.089404+00:00",
+    "title": "Strings in text-overflow: A Win for Truncated Text",
+    "url": "https://css-tricks.com/css-text-overflow-strings/",
+    "url_hash": "a5e40c21d5de64ee0f147be0024f949e",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-04T17:08:21.089404+00:00",
+    "title": "Workflows and Durable Execution: Beyond Request-Response",
+    "url": "https://blog.bytebytego.com/p/workflows-and-durable-execution-beyond",
+    "url_hash": "c4c3d2d7fc66ab40eb70d43a6d996de3",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-04T17:08:21.089404+00:00",
+    "title": "Natural Language Processing With spaCy in Python",
+    "url": "https://realpython.com/natural-language-processing-spacy-python/",
+    "url_hash": "cbc59c8bdc620f0bb74289bfc380c0b4",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-04T17:08:21.089404+00:00",
+    "title": "How to Localize a React App for German-Speaking Users with i18next",
+    "url": "https://www.freecodecamp.org/news/localize-react-app-german-i18next/",
+    "url_hash": "d1fa8512fb00615f48c8d6956c65dea8",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-04T17:08:21.089404+00:00",
+    "title": "Creating tables and data entry in Datasette (Datasette Advent Day 3)",
+    "url": "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/",
+    "url_hash": "ef502be0e766f067fde9bee96a95152b",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-04T17:08:21.089404+00:00",
+    "title": "datasette-graphql 3.1a0",
+    "url": "https://simonwillison.net/2026/Dec/3/datasette-graphql/",
+    "url_hash": "9b16b695ecc5f9ebe4b6d4928be298ad",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-04T17:08:21.089404+00:00",
+    "title": "Quiz: Python itertools By Example",
+    "url": "https://realpython.com/quizzes/python-itertools/",
+    "url_hash": "ff4919c07c005171c9b3eb6f95561d9c",
+    "source_type": "rss"
   }
 ]
