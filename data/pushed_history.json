@@ -16200,5 +16200,147 @@
     "url": "https://realpython.com/quizzes/python-itertools/",
     "url_hash": "ff4919c07c005171c9b3eb6f95561d9c",
     "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-05T17:17:28.887317+00:00",
+    "title": "OpenAI mcpfs: MCP Filesystem Tools",
+    "url": "https://github.com/openai/mcpfs",
+    "url_hash": "b9c075d603742af3de34182efbe92598",
+    "source_type": "hackernews",
+    "repo": "openai/mcpfs"
+  },
+  {
+    "pushed_at": "2026-12-05T17:17:28.887317+00:00",
+    "title": "BetterSPICE is a free, open-source SPICE circuit simulator",
+    "url": "https://bspicesim.com/",
+    "url_hash": "bc896cfbef0a4d38c2354a47ea2b94c6",
+    "source_type": "hackernews"
+  },
+  {
+    "pushed_at": "2026-12-05T17:17:28.887317+00:00",
+    "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
+    "url": "https://andonlabs.com/evals/mmm-bench",
+    "url_hash": "6d8e0ed4ab2a671d4ffb38cd529b06c5",
+    "source_type": "hackernews"
+  },
+  {
+    "pushed_at": "2026-12-05T17:17:28.887317+00:00",
+    "title": "EP235: Classic RAG, GraphRAG & Agentic RAG",
+    "url": "https://blog.bytebytego.com/p/ep235-classic-rag-graphrag-and-agentic",
+    "url_hash": "240d1c9c02721b73aebd8e3062eeb7d6",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-05T17:17:28.887317+00:00",
+    "title": "Expanding AI access for California’s public servants",
+    "url": "https://openai.com/index/expanding-ai-access-california-government",
+    "url_hash": "36c9e1ec4903dcc8789eb556d43e582c",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-05T17:17:28.887317+00:00",
+    "title": "Sierra completes 3 months of work in 2 days with Codex",
+    "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+    "url_hash": "cb0c8bb2fd225ceec643113d37d5cc27",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-05T17:17:28.887317+00:00",
+    "title": "又有二十七家公司加入招聘板，其中十六家公开了薪资",
+    "url": "https://dev.to/bill_zuo_921a4a2d393c9d32/you-you-er-shi-qi-jia-gong-si-jia-ru-zhao-pin-ban-qi-zhong-shi-liu-jia-gong-kai-liao-xin-zi-p8c",
+    "url_hash": "47b105364bfdba246b6d91466a4f9ebc",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-05T17:17:28.887317+00:00",
+    "title": "What is an online assessment (OA), and how do you prepare?",
+    "url": "https://dev.to/fourleaf/what-is-an-online-assessment-oa-and-how-do-you-prepare-a97",
+    "url_hash": "b0232558d026c2041cb699e0071150e4",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-05T17:17:28.887317+00:00",
+    "title": "When the Agent Causes the Incident, Whose Name Goes in the Postmortem?",
+    "url": "https://dev.to/debashish_ghosal/when-the-agent-causes-the-incident-whose-name-goes-in-the-postmortem-123k",
+    "url_hash": "ac1f386a06b8ce84b7b4962875bf1db7",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-05T17:17:28.887317+00:00",
+    "title": "Why not rewrite ESLint in Rust?",
+    "url": "https://github.com/eslint/eslint/discussions/21626",
+    "url_hash": "5edac9b3e02d9de4ba484c0e9a0377d3",
+    "source_type": "hackernews",
+    "repo": "eslint/eslint"
+  },
+  {
+    "pushed_at": "2026-12-05T17:17:28.887317+00:00",
+    "title": "Implementing Interfaces in Python: ABCs and Protocols",
+    "url": "https://realpython.com/python-interface/",
+    "url_hash": "f6d609770acbd666a140173a6a91906f",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-05T17:17:28.887317+00:00",
+    "title": "Get Started With FastAPI",
+    "url": "https://realpython.com/get-started-with-fastapi/",
+    "url_hash": "d262d5dc4e114e0591f332ef8231fd8c",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-05T17:17:28.887317+00:00",
+    "title": "The Real Python Podcast – Episode #321: Exploring Positron: Data Science Focused IDE",
+    "url": "https://realpython.com/podcasts/rpp/321/",
+    "url_hash": "3c6dbbe5a26dce38c295d18a1ec98db0",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-05T17:17:28.887317+00:00",
+    "title": "How to Build an LLM Traffic-Aware AI Inference Platform on Kubernetes with Prefix-Cache Aware Routing and Openrouter Fallback",
+    "url": "https://www.freecodecamp.org/news/how-to-build-an-llm-traffic-aware-ai-inference-platform-on-kubernetes-with-prefix-cache-aware-routing-and-openrouter-fallback/",
+    "url_hash": "8b5c6d0e56cf760363b0f1f487abf5e8",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-05T17:17:28.887317+00:00",
+    "title": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)",
+    "url": "https://simonwillison.net/2026/Dec/4/datasette-lite/",
+    "url_hash": "62989cfaa7b937d8a3ff859021ea5016",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-05T17:17:28.887317+00:00",
+    "title": "Who refuses the double booking?",
+    "url": "https://dev.to/kayashaolu/who-refuses-the-double-booking-4pem",
+    "url_hash": "3e13797073f15526f18483bf11eef3b6",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-05T17:17:28.887317+00:00",
+    "title": "Exercise may increase muscle size primarily by reducing protein breakdown",
+    "url": "https://www.cell.com/iscience/fulltext/S2589-0042(26)03807-1",
+    "url_hash": "43d816bb16542f0b0739f01393729f6f",
+    "source_type": "hackernews"
+  },
+  {
+    "pushed_at": "2026-12-05T17:17:28.887317+00:00",
+    "title": "We're hiring at ByteByteGo",
+    "url": "https://blog.bytebytego.com/p/were-hiring-at-bytebytego",
+    "url_hash": "528d38bbe1ee0868a116a59c9d3bbf6a",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-05T17:17:28.887317+00:00",
+    "title": "Quoting Lawrence Lessig",
+    "url": "https://simonwillison.net/2026/Dec/5/lawrence-lessig/",
+    "url_hash": "8c91355afd52c4f501a71604dab1fff3",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-05T17:17:28.887317+00:00",
+    "title": "FreeHand",
+    "url": "https://microsoft.github.io/FreeHand/",
+    "url_hash": "3fd871bd44d4dbc426fd43a05c1d2bd7",
+    "source_type": "hackernews"
   }
 ]
