@@ -16623,5 +16623,146 @@
     "url": "https://realpython.com/interacting-with-python/",
     "url_hash": "32a42cff4d414f2914259451fed68bd4",
     "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-08T20:34:47.802341+00:00",
+    "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+    "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+    "url_hash": "8bb8063594c218bca8ba2ed69da3aeca",
+    "source_type": "hackernews",
+    "repo": "ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost"
+  },
+  {
+    "pushed_at": "2026-12-08T20:34:47.802341+00:00",
+    "title": "How Can a Small LLM Outsmart a Bigger Model",
+    "url": "https://blog.bytebytego.com/p/how-can-a-small-llm-outsmart-a-bigger",
+    "url_hash": "63ebcd5b400474609dc616dbe0c0013d",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-08T20:34:47.802341+00:00",
+    "title": "A web app for running live transcription through Cohere Transcribe 2",
+    "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+    "url_hash": "48428856b71a78112e6becb401cd59a9",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-08T20:34:47.802341+00:00",
+    "title": "datasette-llm 0.3a0",
+    "url": "https://simonwillison.net/2026/Dec/7/datasette-llm-2/",
+    "url_hash": "165a66ee7f3a7b2135beaf9c62ff5aad",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-08T20:34:47.802341+00:00",
+    "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+    "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+    "url_hash": "0fa0ab410cdf5f7e650e6d76576dfd8e",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-08T20:34:47.802341+00:00",
+    "title": "State of AI 2026 by OpenRouter",
+    "url": "https://openrouter.ai/state-of-ai/2026",
+    "url_hash": "cd91faae6209e4a6bbd0863df7e8e497",
+    "source_type": "hackernews"
+  },
+  {
+    "pushed_at": "2026-12-08T20:34:47.802341+00:00",
+    "title": "Make a Location-Based Web App With Django and GeoDjango",
+    "url": "https://realpython.com/location-based-app-with-geodjango-tutorial/",
+    "url_hash": "a9bdeb1f0c002a7621a5942d5f45d5b5",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-08T20:34:47.802341+00:00",
+    "title": "How to Build a Job Search Engine with PostgreSQL and pgvector",
+    "url": "https://www.freecodecamp.org/news/build-job-search-engine-postgresql-pgvector/",
+    "url_hash": "ace70b7cef8c3643c308636bec0ac44a",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-08T20:34:47.802341+00:00",
+    "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
+    "url": "https://simonwillison.net/2026/Dec/7/llm/",
+    "url_hash": "49ee48c8f8a1b0bfff6c9b83ef661a73",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-08T20:34:47.802341+00:00",
+    "title": "How to Learn AI in Commercial Real Estate: A Practical Path",
+    "url": "https://dev.to/pacificsoftwareventures/how-to-learn-ai-in-commercial-real-estate-a-practical-path-55c1",
+    "url_hash": "c34aaed238a515dbaf79c9dffe5ac668",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-08T20:34:47.802341+00:00",
+    "title": "Python import: Advanced Techniques and Tips",
+    "url": "https://realpython.com/python-import/",
+    "url_hash": "c7a299f989c01702d5ca9eda16c8d352",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-08T20:34:47.802341+00:00",
+    "title": "Get Started With Django Part 3: Django View Authorization",
+    "url": "https://realpython.com/django-view-authorization/",
+    "url_hash": "cf9ec34bd581c5209e248e776a283790",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-08T20:34:47.802341+00:00",
+    "title": "Quiz: Build an AI Agent From Scratch in Python",
+    "url": "https://realpython.com/quizzes/build-ai-agent-scratch-python/",
+    "url_hash": "a61a41cd9d80b96eac1a36222ce8ddda",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-08T20:34:47.802341+00:00",
+    "title": "Quiz: Python Type Checking",
+    "url": "https://realpython.com/quizzes/python-type-checking/",
+    "url_hash": "d7f24e1adcba8c8f6147700f7bfe3cb0",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-08T20:34:47.802341+00:00",
+    "title": "How to Build a Container Runtime in Go",
+    "url": "https://www.freecodecamp.org/news/how-to-build-a-container-runtime-in-go/",
+    "url_hash": "197f0a4956801cef8cfa34c4c9db4b6e",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-08T20:34:47.802341+00:00",
+    "title": "What Changed in DMARC in 2026? How to Update Your Records for RFC 9989",
+    "url": "https://www.freecodecamp.org/news/dmarc-rfc-9989-changes/",
+    "url_hash": "7e325c78b1190d5efbba66eb6ef99835",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-08T20:34:47.802341+00:00",
+    "title": "Post-quantum SSH on the Hub",
+    "url": "https://huggingface.co/blog/ssh-post-quantum",
+    "url_hash": "9a0752ca76ac5c85332af7f8be511e87",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-08T20:34:47.802341+00:00",
+    "title": "Reading the public job feeds of Personio, Teamtailor and Pinpoint",
+    "url": "https://dev.to/veridiansoftware/reading-the-public-job-feeds-of-personio-teamtailor-and-pinpoint-3o29",
+    "url_hash": "258aa5deaffe0a3836ba0165bd30df74",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-08T20:34:47.802341+00:00",
+    "title": "'War Thunder' Forum, Famous for Leaking Government Secrets, Is Shutting Down",
+    "url": "https://warthunder.com/en/news/10366-the-war-thunder-forum-closure-en",
+    "url_hash": "bf551124e482a211432cbea03a02eb78",
+    "source_type": "hackernews"
+  },
+  {
+    "pushed_at": "2026-12-08T20:34:47.802341+00:00",
+    "title": "Updates to R2 Pricing in 2027",
+    "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-r2-pricing-update/",
+    "url_hash": "1cff8179e8facca59ee5310306ce964b",
+    "source_type": "hackernews"
   }
 ]
