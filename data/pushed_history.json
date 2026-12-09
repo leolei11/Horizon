@@ -16764,5 +16764,145 @@
     "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-r2-pricing-update/",
     "url_hash": "1cff8179e8facca59ee5310306ce964b",
     "source_type": "hackernews"
+  },
+  {
+    "pushed_at": "2026-12-09T23:31:07.640556+00:00",
+    "title": "Build AI Agents from Scratch with JavaScript",
+    "url": "https://www.freecodecamp.org/news/build-ai-agents-from-scratch-with-javascript/",
+    "url_hash": "dc6b9ee5bc0da5e75abe5aa8c60b0443",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-09T23:31:07.640556+00:00",
+    "title": "How to Build an Agentic Home Network Security System with A2A, A2UI, Flutter, Serverpod 4 and Antigravity",
+    "url": "https://www.freecodecamp.org/news/how-to-build-an-agentic-home-network-security-system/",
+    "url_hash": "46aa063ec6e097fafd53f88fabee3268",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-09T23:31:07.640556+00:00",
+    "title": "Earshot: speech to text that stays on your device",
+    "url": "https://simonwillison.net/2026/Dec/8/earshot/",
+    "url_hash": "5b5c8540dcfea23bac184a7d669020a6",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-09T23:31:07.640556+00:00",
+    "title": "Scaling a coordinated response to critical vulnerabilities",
+    "url": "https://openai.com/index/vulnerability-response-with-ai",
+    "url_hash": "87fce9454cc611f50a48b9231ef2156a",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-09T23:31:07.640556+00:00",
+    "title": "Spec-Driven Development With AI: A Hands-on OpenSpec Guide",
+    "url": "https://realpython.com/sdd-openspec/",
+    "url_hash": "b463411f801efafe1558d329782742ff",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-09T23:31:07.640556+00:00",
+    "title": "How to Manage Context for Long-Running AI Agents",
+    "url": "https://www.freecodecamp.org/news/how-to-manage-context-for-long-running-ai-agents/",
+    "url_hash": "b851099c17597117d36b86b5c5437a26",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-09T23:31:07.640556+00:00",
+    "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+    "url": "https://huggingface.co/blog/recall-eval",
+    "url_hash": "0c444d2783b1add8dc4bfeb7ba4e4b35",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-09T23:31:07.640556+00:00",
+    "title": "What to put on a portfolio page when you have no portfolio",
+    "url": "https://dev.to/abhi964644/what-to-put-on-a-portfolio-page-when-you-have-no-portfolio-5a80",
+    "url_hash": "d376c91883eca5703319fd5146448ef3",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-09T23:31:07.640556+00:00",
+    "title": "datasette 1.0a48",
+    "url": "https://simonwillison.net/2026/Dec/9/datasette/",
+    "url_hash": "751cc5efc7eb17132ba39df0c9fcd38d",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-09T23:31:07.640556+00:00",
+    "title": "How to Debug Scroll-Driven Animations with Chrome DevTools AI assistance",
+    "url": "https://www.freecodecamp.org/news/how-to-debug-scroll-driven-animations-with-chrome-devtools-ai-assistance/",
+    "url_hash": "5f5de1a101975554ce05d4d296f52b90",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-09T23:31:07.640556+00:00",
+    "title": "The Datasette JSON API (Datasette Advent Day 8)",
+    "url": "https://simonwillison.net/2026/Dec/8/the-datasette-json-api/",
+    "url_hash": "d0549e5c02399caeaa816ca26a4184df",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-09T23:31:07.640556+00:00",
+    "title": "Does Postgres need a bug tracker?",
+    "url": "https://postgresweekly.com/issues/677",
+    "url_hash": "3dd195470acf4cf113f5aa432ad5acb7",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-09T23:31:07.640556+00:00",
+    "title": "The freelance rate checklist I got wrong for a full year",
+    "url": "https://dev.to/pr0biex/the-freelance-rate-checklist-i-got-wrong-for-a-full-year-13ah",
+    "url_hash": "a002d1df2eabd618028eb7dd980d7302",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-09T23:31:07.640556+00:00",
+    "title": "dbshare.town publishes SQLite databases via AT Protocol and Bluesky",
+    "url": "https://simonwillison.net/2026/Dec/9/dbshare-town/",
+    "url_hash": "c335b7db43b6f2aca9a07b3c92b3f91e",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-09T23:31:07.640556+00:00",
+    "title": "SwiftCrossUI",
+    "url": "https://swiftcrossui.dev/",
+    "url_hash": "b49738ed1c780af23eb74bda73552073",
+    "source_type": "hackernews"
+  },
+  {
+    "pushed_at": "2026-12-09T23:31:07.640556+00:00",
+    "title": "Sites for Waking, Worlds for Dreaming: Daiki Fujita Portfolio 2026",
+    "url": "https://tympanus.net/codrops/2026/12/09/daiki-fujita-portfolio-2026/",
+    "url_hash": "3aa79fa4bb9feec486613b382f446995",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-09T23:31:07.640556+00:00",
+    "title": "Material and Cupertino Decoupling in Flutter: How to Migrate Without Breaking Your Dependencies",
+    "url": "https://www.freecodecamp.org/news/material-and-cupertino-decoupling-in-flutter-migrate-without-breaking-dependencies/",
+    "url_hash": "50c80d6ffa648dedded3783d98eb0c76",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-09T23:31:07.640556+00:00",
+    "title": "GPUI Has Its Own Repository",
+    "url": "https://zed.dev/blog/gpui-own-repository",
+    "url_hash": "a688f8d8fce07ec6b761f9bec3abff2d",
+    "source_type": "hackernews"
+  },
+  {
+    "pushed_at": "2026-12-09T23:31:07.640556+00:00",
+    "title": "Using Python for Data Analysis",
+    "url": "https://realpython.com/courses/using-python-for-data-analysis/",
+    "url_hash": "da1e59285657730108dcf5a8134d74c6",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-09T23:31:07.640556+00:00",
+    "title": "SettingWithCopyWarning in pandas: Views vs Copies",
+    "url": "https://realpython.com/pandas-settingwithcopywarning/",
+    "url_hash": "c42a34a457780c02f90b95690541c9d8",
+    "source_type": "rss"
   }
 ]
