@@ -16904,5 +16904,146 @@
     "url": "https://realpython.com/pandas-settingwithcopywarning/",
     "url_hash": "c42a34a457780c02f90b95690541c9d8",
     "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-11T01:37:37.488252+00:00",
+    "title": "GitLab pushes a prompt injection to every instance",
+    "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
+    "url_hash": "34bee70820fa2fd6227fef10105b18cb",
+    "source_type": "hackernews"
+  },
+  {
+    "pushed_at": "2026-12-11T01:37:37.488252+00:00",
+    "title": "Gemini Transcribe 1",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+    "url_hash": "045da6885bde5949bd4a4d9bfc2ba928",
+    "source_type": "hackernews"
+  },
+  {
+    "pushed_at": "2026-12-11T01:37:37.488252+00:00",
+    "title": "Qwen-SVG",
+    "url": "https://github.com/QwenLM/Qwen-SVG",
+    "url_hash": "1d4723c4ad5bf8bc4efbade229b2c856",
+    "source_type": "hackernews",
+    "repo": "qwenlm/qwen-svg"
+  },
+  {
+    "pushed_at": "2026-12-11T01:37:37.488252+00:00",
+    "title": "Grafana introduces open-weight models for Observability",
+    "url": "https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/",
+    "url_hash": "8bf90ff7302d42638fa0aa314373c821",
+    "source_type": "hackernews"
+  },
+  {
+    "pushed_at": "2026-12-11T01:37:37.488252+00:00",
+    "title": "ZAYA1.5-8B-Diffusion: 61.1% on SWE-bench Verified, 2.1x faster decoding",
+    "url": "https://www.zyphra.com/our-work/zaya1.5-8b-diffusion",
+    "url_hash": "83b9416c53f0b058897722b45a907b59",
+    "source_type": "hackernews"
+  },
+  {
+    "pushed_at": "2026-12-11T01:37:37.488252+00:00",
+    "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
+    "url": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
+    "url_hash": "22774fa5a46e0eec75d1a44058a105bc",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-11T01:37:37.488252+00:00",
+    "title": "Phonon TTS now speaks 15 languages",
+    "url": "https://huggingface.co/blog/phonon-15-languages",
+    "url_hash": "5274b539b7c4f8c30eb5c3f3ea7ec3ce",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-11T01:37:37.488252+00:00",
+    "title": "The 2027 CV: Nobody Reads It, AI Screens It, Humans Skim It",
+    "url": "https://dev.to/faraz_farhan_83ed23a154a2/the-2027-cv-nobody-reads-it-ai-screens-it-humans-skim-it-557h",
+    "url_hash": "cbb8d087bd4f4b4fb2a676b8fe31932d",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-11T01:37:37.488252+00:00",
+    "title": "How to Stay Sharp When AI Writes Most of Your Code",
+    "url": "https://dev.to/teki_solves_fb72717580279/how-to-stay-sharp-when-ai-writes-most-of-your-code-31lp",
+    "url_hash": "69b40ad7813b491d04b1d878c2d15365",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-11T01:37:37.488252+00:00",
+    "title": "Getting your first guest post published: a practical path for new writers",
+    "url": "https://dev.to/jessemhoffer/getting-your-first-guest-post-published-a-practical-path-for-new-writers-2lgp",
+    "url_hash": "c7af81ab553f78c87639fcce4c990412",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-11T01:37:37.488252+00:00",
+    "title": "Less Noise, More Good Stuff: Introducing Codrops Discover",
+    "url": "https://tympanus.net/codrops/2026/12/10/introducing-discover/",
+    "url_hash": "cf43f10ec338c64e16dbc0b06317ef03",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-11T01:37:37.488252+00:00",
+    "title": "::highlight()",
+    "url": "https://css-tricks.com/almanac/pseudo-selectors/h/highlight/",
+    "url_hash": "12cde7155841dd2fcb0bf353b5291ba7",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-11T01:37:37.488252+00:00",
+    "title": "7 CSS Features I Use For Writing Concise Code",
+    "url": "https://css-tricks.com/7-css-features-for-concise-code/",
+    "url_hash": "ef8609303dcf1f7109e48bab7248e2a4",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-11T01:37:37.488252+00:00",
+    "title": "The Full Spectrum Of Data Consistency Models",
+    "url": "https://blog.bytebytego.com/p/the-full-spectrum-of-data-consistency",
+    "url_hash": "0a9d0afdf4aea19037ade60d8ff1ecd7",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-11T01:37:37.488252+00:00",
+    "title": "NiceGUI: A Browser Frontend for Your Python Code",
+    "url": "https://realpython.com/nicegui/",
+    "url_hash": "e123be00df86c69c2c4b0f2b63bee41d",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-11T01:37:37.488252+00:00",
+    "title": "Use PyQt's QThread to Prevent Freezing GUIs",
+    "url": "https://realpython.com/python-pyqt-qthread/",
+    "url_hash": "803c79ce17cf95943d722abeddecbc60",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-11T01:37:37.488252+00:00",
+    "title": "Refactoring Python Applications for Simplicity",
+    "url": "https://realpython.com/python-refactoring/",
+    "url_hash": "a6c0de09656030b673644ac6e70c60bc",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-11T01:37:37.488252+00:00",
+    "title": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)",
+    "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/",
+    "url_hash": "59da0b961e45b4d31704fff342ae142b",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-11T01:37:37.488252+00:00",
+    "title": "Your Pipeline Is a List, Not a Feeling: Six Conversations, Three Asks, Five Touches",
+    "url": "https://dev.to/plainworkstudio/your-pipeline-is-a-list-not-a-feeling-six-conversations-three-asks-five-touches-2dc2",
+    "url_hash": "61979a5246abe41422a5fed3425f46fb",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-11T01:37:37.488252+00:00",
+    "title": "How to Calculate Your True Freelance Hourly Rate & 2027 Quarterly Taxes (Exact Spreadsheet Formulas + Free Calculator)",
+    "url": "https://dev.to/ledgerandloom/how-to-calculate-your-true-freelance-hourly-rate-2027-quarterly-taxes-exact-spreadsheet-formulas-4j0f",
+    "url_hash": "8faeb4f0210622b8634d94ff5fba12b6",
+    "source_type": "rss"
   }
 ]
