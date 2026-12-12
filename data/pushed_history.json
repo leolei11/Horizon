@@ -17045,5 +17045,146 @@
     "url": "https://dev.to/ledgerandloom/how-to-calculate-your-true-freelance-hourly-rate-2027-quarterly-taxes-exact-spreadsheet-formulas-4j0f",
     "url_hash": "8faeb4f0210622b8634d94ff5fba12b6",
     "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-12T01:34:42.971681+00:00",
+    "title": "GPT-6.3 Astra",
+    "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+    "url_hash": "041adb55434aecb57c8491634b1f81ce",
+    "source_type": "hackernews"
+  },
+  {
+    "pushed_at": "2026-12-12T01:34:42.971681+00:00",
+    "title": "The Real Python Podcast – Episode #322: Setting Up Python Projects for Agentic Coding and Refactoring",
+    "url": "https://realpython.com/podcasts/rpp/322/",
+    "url_hash": "8b2269be0040039383a2bd39d6dabc87",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-12T01:34:42.971681+00:00",
+    "title": "Weight Space Programming Explained",
+    "url": "https://www.freecodecamp.org/news/weight-space-programming-explained/",
+    "url_hash": "f1f591bf43de4b7d94db7a05b6e72633",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-12T01:34:42.971681+00:00",
+    "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
+    "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
+    "url_hash": "95932e5a1747d00c026ebd7a548a5d3a",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-12T01:34:42.971681+00:00",
+    "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+    "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+    "url_hash": "0dc76587075585de214e803263470d48",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-12T01:34:42.971681+00:00",
+    "title": "Senior Developer to Product Builder: Ten Steps, Shown on One Developer",
+    "url": "https://dev.to/mariankamenistak/senior-developer-to-product-builder-ten-steps-shown-on-one-developer-5ele",
+    "url_hash": "0ce81a5a33b475230dc89723cf748888",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-12T01:34:42.971681+00:00",
+    "title": "Senior software engineer salary in 2027: median vs top band",
+    "url": "https://dev.to/mariankamenistak/senior-software-engineer-salary-in-2027-median-vs-top-band-3l6l",
+    "url_hash": "efd1e2699fa7320e1321e56500b5e5ce",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-12T01:34:42.971681+00:00",
+    "title": "Remote AI Security Evaluation & Cybersecurity Expert Roles (Dec 2026): Live Hourly Rates ($40-$184/hr) Across 11 Platforms",
+    "url": "https://dev.to/cyberjobscc/remote-ai-security-evaluation-cybersecurity-expert-roles-dec-2026-live-hourly-rates-49ae",
+    "url_hash": "2ffc4e54e35453e779d1383b5b075e6d",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-12T01:34:42.971681+00:00",
+    "title": "How to search Hacker News \"Who is hiring?\" for remote jobs with salary and visa sponsorship",
+    "url": "https://dev.to/minerjoven/how-to-search-hacker-news-who-is-hiring-for-remote-jobs-with-salary-and-visa-sponsorship-ehg",
+    "url_hash": "2cbdd501e9f29c0b86588783d333ec32",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-12T01:34:42.971681+00:00",
+    "title": "Cosmopolitan v5.0",
+    "url": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0",
+    "url_hash": "9c7a5a0cabf276aae935bf60a08746e4",
+    "source_type": "hackernews",
+    "repo": "jart/cosmopolitan"
+  },
+  {
+    "pushed_at": "2026-12-12T01:34:42.971681+00:00",
+    "title": "Styling <audio> and <video> with CSS",
+    "url": "https://css-tricks.com/styling-audio-video-css/",
+    "url_hash": "cdc4a49dae800cac93b74bba68e15f4d",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-12T01:34:42.971681+00:00",
+    "title": "Domain-Driven Design (DDD) Demystified",
+    "url": "https://blog.bytebytego.com/p/domain-driven-design-ddd-demystified-182",
+    "url_hash": "cee9e52586dcd40a2cbdad5564546bc0",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-12T01:34:42.971681+00:00",
+    "title": "PyPy: Faster Python With Minimal Effort",
+    "url": "https://realpython.com/pypy-faster-python/",
+    "url_hash": "3449fa76e6810344b2af6d7a13a35939",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-12T01:34:42.971681+00:00",
+    "title": "Hosting a Django Project on Heroku",
+    "url": "https://realpython.com/django-hosting-on-heroku/",
+    "url_hash": "d3f018b9c9102ebbac59d834fe4cc8fd",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-12T01:34:42.971681+00:00",
+    "title": "Unpatched critical vulnerabilities in orjson",
+    "url": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
+    "url_hash": "07c9caf6bf581f40c2f1f96612b7b576",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-12T01:34:42.971681+00:00",
+    "title": "sqlite-utils 4.3",
+    "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils/",
+    "url_hash": "6f373a2d9b62dca778ec25ea9bc01853",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-12T01:34:42.971681+00:00",
+    "title": "How I'd price freelance work from scratch (with a worked example)",
+    "url": "https://dev.to/nomenzo/how-id-price-freelance-work-from-scratch-with-a-worked-example-1naa",
+    "url_hash": "72b0721baf37df8b4ffb694b976853b1",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-12T01:34:42.971681+00:00",
+    "title": "How to put a team capstone on your resume using one SQL query",
+    "url": "https://dev.to/larbisahli_/how-to-put-a-team-capstone-on-your-resume-using-one-sql-query-l2j",
+    "url_hash": "ad456127ab6a7bb3bcd430743bccc405",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-12T01:34:42.971681+00:00",
+    "title": "Engineer Turned Product Manager? 9 Apps I'd Install on a New MacBook Before the First PRD (2026)",
+    "url": "https://dev.to/jeff_feldman_7ab3898/engineer-turned-product-manager-9-apps-id-install-on-a-new-macbook-before-the-first-prd-2026-2a54",
+    "url_hash": "0de2e0c1cd387d7eea3a458eec4d737c",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-12T01:34:42.971681+00:00",
+    "title": "Quiz: NiceGUI: A Browser Frontend for Your Python Code",
+    "url": "https://realpython.com/quizzes/nicegui/",
+    "url_hash": "b53496be055f38d79e5c94285a28f01f",
+    "source_type": "rss"
   }
 ]
