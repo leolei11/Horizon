@@ -17470,5 +17470,146 @@
     "url": "https://realpython.com/quizzes/aws-chalice-serverless-python/",
     "url_hash": "05bac581ed39bf0603b9a3cb4c527d69",
     "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-15T05:16:40.170419+00:00",
+    "title": "Skydive",
+    "url": "https://openai.com/index/meet-skydive/",
+    "url_hash": "7f95edc1fb2b37c5d13519223cb16eea",
+    "source_type": "hackernews"
+  },
+  {
+    "pushed_at": "2026-12-15T05:16:40.170419+00:00",
+    "title": "DeepSeek-v4.1-Flash-1214",
+    "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+    "url_hash": "5124b4f082bd09c1822cb28b5759b863",
+    "source_type": "hackernews"
+  },
+  {
+    "pushed_at": "2026-12-15T05:16:40.170419+00:00",
+    "title": "Gemini Agent",
+    "url": "https://gemini.google/overview/agent/",
+    "url_hash": "f98f5829bfabf67ab596b8fac3ebc2ec",
+    "source_type": "hackernews"
+  },
+  {
+    "pushed_at": "2026-12-15T05:16:40.170419+00:00",
+    "title": "How to Turn Agents into UI Experts with Chromatic",
+    "url": "https://tympanus.net/codrops/2026/12/14/agents-ui-experts-chromatic/",
+    "url_hash": "ea2b2a2f724855c29b46af41996ab8bb",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-15T05:16:40.170419+00:00",
+    "title": "How to Build an AI Agent with Encryption and Cryptographic Authorization",
+    "url": "https://www.freecodecamp.org/news/how-to-build-an-ai-agent-with-encryption-and-cryptographic-authorization/",
+    "url_hash": "348c97b6be3337b34e32c1776be3e66e",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-15T05:16:40.170419+00:00",
+    "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
+    "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
+    "url_hash": "a7c4fa301b01bdabf8f762f12d2580a7",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-15T05:16:40.170419+00:00",
+    "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+    "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+    "url_hash": "ca8574c144c4a00677ab754764b54829",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-15T05:16:40.170419+00:00",
+    "title": "How teams across MIXI build software with Codex",
+    "url": "https://openai.com/business/customer-stories/mixi-codex",
+    "url_hash": "cd69c02bcf747a9ec57dec68e052cccd",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-15T05:16:40.170419+00:00",
+    "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+    "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+    "url_hash": "7acefc725aae4417690671ebf1f1bbd7",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-15T05:16:40.170419+00:00",
+    "title": "Two small calculators I use before saying yes to AI and editing work",
+    "url": "https://dev.to/ajirichest/two-small-calculators-i-use-before-saying-yes-to-ai-and-editing-work-4eld",
+    "url_hash": "ff3e31fc5a355998986bdd2d2bca21cb",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-15T05:16:40.170419+00:00",
+    "title": "I got hacked and now treat local security with more care",
+    "url": "https://mrlokans.work/posts/towards-a-more-secure-local-environment/",
+    "url_hash": "2340a9430def475f847ec1e9ab5d849a",
+    "source_type": "hackernews"
+  },
+  {
+    "pushed_at": "2026-12-15T05:16:40.170419+00:00",
+    "title": "Simulating iOS and Android",
+    "url": "https://peachsim.com/why",
+    "url_hash": "9440969fe7b8d339dbfd276b829ff956",
+    "source_type": "hackernews"
+  },
+  {
+    "pushed_at": "2026-12-15T05:16:40.170419+00:00",
+    "title": "Show HN: Grad – open-source post-training stack for developers",
+    "url": "https://github.com/gradiated/grad",
+    "url_hash": "9e4c23238dab4222442134398d8f7d3e",
+    "source_type": "hackernews",
+    "repo": "gradiated/grad"
+  },
+  {
+    "pushed_at": "2026-12-15T05:16:40.170419+00:00",
+    "title": "Clarifying random() Cache",
+    "url": "https://css-tricks.com/css-random-cache/",
+    "url_hash": "135c51083a4da4ffdb65d3c46b1efdc2",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-15T05:16:40.170419+00:00",
+    "title": "Build an LLM RAG Chatbot With LangChain",
+    "url": "https://realpython.com/build-llm-rag-chatbot-with-langchain/",
+    "url_hash": "4510b6da458ec3287f7e7ef0f7dee84c",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-15T05:16:40.170419+00:00",
+    "title": "First Steps With PySpark and Big Data Processing",
+    "url": "https://realpython.com/pyspark-intro/",
+    "url_hash": "fd32d972ad184266ed19e7e39d288fae",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-15T05:16:40.170419+00:00",
+    "title": "Handling SQL Databases With PyQt: The Basics",
+    "url": "https://realpython.com/python-pyqt-database/",
+    "url_hash": "452648cab94a1109b53410211f31b65d",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-15T05:16:40.170419+00:00",
+    "title": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14)",
+    "url": "https://simonwillison.net/2026/Dec/14/refactoring-tables/",
+    "url_hash": "6ff9d9ef803004460fe102f6a87b47ba",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-15T05:16:40.170419+00:00",
+    "title": "Quoting Sarah Drasner",
+    "url": "https://simonwillison.net/2026/Dec/14/sarah-drasner/",
+    "url_hash": "b16721f1a6b3a9f6075041f9ad1e1b54",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-15T05:16:40.170419+00:00",
+    "title": "ATS Knockout Questions: Why You're Rejected Instantly",
+    "url": "https://dev.to/muhammadalimughal/ats-knockout-questions-why-youre-rejected-instantly-179m",
+    "url_hash": "4224340e3d6a7edc4b29047cdf57ad07",
+    "source_type": "rss"
   }
 ]
