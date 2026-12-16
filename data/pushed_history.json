@@ -17611,5 +17611,146 @@
     "url": "https://dev.to/muhammadalimughal/ats-knockout-questions-why-youre-rejected-instantly-179m",
     "url_hash": "4224340e3d6a7edc4b29047cdf57ad07",
     "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-16T03:50:00.648878+00:00",
+    "title": "datasette-agent-sandbox-sprites 0.1a0",
+    "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/",
+    "url_hash": "d884db32bc2c2dd710ca733f529bfe0e",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-16T03:50:00.648878+00:00",
+    "title": "Ask HN: Are you using your co-workers vibecoded tools?",
+    "url": "https://news.ycombinator.com/item?id=50908326",
+    "url_hash": "ce202e96c57824beacd9c2ca638b50e6",
+    "source_type": "hackernews"
+  },
+  {
+    "pushed_at": "2026-12-16T03:50:00.648878+00:00",
+    "title": "How Meesho lets AI clear low-risk pull requests",
+    "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+    "url_hash": "d059abd9c04996e4783d9832cd16f707",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-16T03:50:00.648878+00:00",
+    "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+    "url": "https://huggingface.co/blog/phonon-small",
+    "url_hash": "34fbc57fd9d62d653e485e2054d2b274",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-16T03:50:00.648878+00:00",
+    "title": "The ATS does not read your CV the way a person does",
+    "url": "https://dev.to/annafu_video/the-ats-does-not-read-your-cv-the-way-a-person-does-43m2",
+    "url_hash": "2bc1ead40f807600043d9b946bc78b12",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-16T03:50:00.648878+00:00",
+    "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
+    "url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
+    "url_hash": "acdf6337e6c778b38aa956a673d9fc69",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-16T03:50:00.648878+00:00",
+    "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
+    "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
+    "url_hash": "9095f81372ec9b5321ed2acb3b3611dd",
+    "source_type": "hackernews"
+  },
+  {
+    "pushed_at": "2026-12-16T03:50:00.648878+00:00",
+    "title": "Show HN: Dedalus Machines – Putting the E back in EC2",
+    "url": "https://news.ycombinator.com/item?id=50905886",
+    "url_hash": "02f9f713485215b377f89a65f2dbfff7",
+    "source_type": "hackernews"
+  },
+  {
+    "pushed_at": "2026-12-16T03:50:00.648878+00:00",
+    "title": "Fibmalloc, the new fastest general-purpose memory allocator",
+    "url": "https://github.com/rfgplk/fibmalloc",
+    "url_hash": "58bc4cba929cff47279f8624821ca3e8",
+    "source_type": "hackernews",
+    "repo": "rfgplk/fibmalloc"
+  },
+  {
+    "pushed_at": "2026-12-16T03:50:00.648878+00:00",
+    "title": "New to the web platform in November",
+    "url": "https://web.dev/blog/web-platform-11-2026?hl=en",
+    "url_hash": "c139ae10fc10c3a2c03bfd071daf8b29",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-16T03:50:00.648878+00:00",
+    "title": "Sprites 2",
+    "url": "https://docs.fly.io/sprites/sprites-2/overview",
+    "url_hash": "516ccd078b397c7504c259436f71b780",
+    "source_type": "hackernews"
+  },
+  {
+    "pushed_at": "2026-12-16T03:50:00.648878+00:00",
+    "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+    "url": "https://jo3-l.dev/posts/chonky-sdk/",
+    "url_hash": "e8ccb5ccac79bbe2929a82b50bde6365",
+    "source_type": "hackernews"
+  },
+  {
+    "pushed_at": "2026-12-16T03:50:00.648878+00:00",
+    "title": "I Built a Zero-Signup 10-Second ATS Resume Checker on Cloudflare Pages ($0/mo)",
+    "url": "https://dev.to/blueskyworks/i-built-a-zero-signup-10-second-ats-resume-checker-on-cloudflare-pages-0mo-38gb",
+    "url_hash": "6711b748acf178b9b10494fdd6d39d3b",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-16T03:50:00.648878+00:00",
+    "title": "Build a Content Aggregator in Python",
+    "url": "https://realpython.com/build-a-content-aggregator-python/",
+    "url_hash": "55620b7fa0f68b6dcbe5e4d704cd551b",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-16T03:50:00.648878+00:00",
+    "title": "How Rate Limiting Works: Token Bucket, Leaky Bucket, and Sliding Window Explained",
+    "url": "https://www.freecodecamp.org/news/how-rate-limiting-works-token-bucket-leaky-bucket-and-sliding-window-explained/",
+    "url_hash": "398b8e7cfa6ba246dfc6b7aa1e938446",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-16T03:50:00.648878+00:00",
+    "title": "How to Build a Data Lake on AWS Using Amazon S3, Glue, and Athena",
+    "url": "https://www.freecodecamp.org/news/build-a-data-lake-using-s3-glue-and-athena/",
+    "url_hash": "2cde0ce832237e80c38b3c12b6dcc047",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-16T03:50:00.648878+00:00",
+    "title": "A Synth, a Timeline Editor and a CMS for One: The Custom Tools Behind Orchestrated",
+    "url": "https://tympanus.net/codrops/2026/12/15/orchestrated/",
+    "url_hash": "f3b51bdb971fb5a9055ad169bd6e70c2",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-16T03:50:00.648878+00:00",
+    "title": "Platform Fees Don't Add, They Multiply: The Gross-Up Math",
+    "url": "https://dev.to/t_1fe83780f892229be5ff97a/platform-fees-dont-add-they-multiply-the-gross-up-math-2nl6",
+    "url_hash": "08ff41f2bf2d68aeb1d137be15408194",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-16T03:50:00.648878+00:00",
+    "title": "datasette-secrets 0.3a1",
+    "url": "https://simonwillison.net/2026/Dec/15/datasette-secrets/",
+    "url_hash": "2b0ace99da1050a9ee98b10ffe6be38b",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-16T03:50:00.648878+00:00",
+    "title": "datasette-agent-sandbox 0.1a0",
+    "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/",
+    "url_hash": "58c75202089a8c3785b667103da9b7b0",
+    "source_type": "rss"
   }
 ]
