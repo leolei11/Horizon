@@ -17752,5 +17752,146 @@
     "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/",
     "url_hash": "58c75202089a8c3785b667103da9b7b0",
     "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-16T19:04:22.152018+00:00",
+    "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+    "url": "https://huggingface.co/blog/tokenizers-v1-release",
+    "url_hash": "588ba285b0b80d49ea5c34befc6143b2",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-16T19:04:22.152018+00:00",
+    "title": "Ask HN: How do I stop getting dumber",
+    "url": "https://simonwillison.net/2026/Dec/15/hn-50906511/",
+    "url_hash": "bc4abbd9e2de877e329d69aecf2e4047",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-16T19:04:22.152018+00:00",
+    "title": "Your Skills Section Is in the Resume. The Parser Still Cannot Find It.",
+    "url": "https://dev.to/jordanvance/your-skills-section-is-in-the-resume-the-parser-still-cannot-find-it-48l",
+    "url_hash": "947934dbba2901e65e785b3e1867beb5",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-16T19:04:22.152018+00:00",
+    "title": "How Brex is testing Daybreak to speed up security reviews",
+    "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+    "url_hash": "991797d075e8dace7fbce5ac39d31d9a",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-16T19:04:22.152018+00:00",
+    "title": "Ubiquiti Introduces UniFi Remote and Hardware KVM",
+    "url": "https://blog.ui.com/article/introducing-unifi-remote",
+    "url_hash": "f5a31d7abc85abbb27e466ccbfb28f29",
+    "source_type": "hackernews"
+  },
+  {
+    "pushed_at": "2026-12-16T19:04:22.152018+00:00",
+    "title": "OpenAI: Dynamic Weird Machine Programming",
+    "url": "https://openai.com/index/dynamic-weird-machine-programming/",
+    "url_hash": "d270f1b1fec651bbd0cb805ae1326558",
+    "source_type": "hackernews"
+  },
+  {
+    "pushed_at": "2026-12-16T19:04:22.152018+00:00",
+    "title": "Decoupling the Unix Dynamic Linker from the C Library",
+    "url": "https://arxiv.org/abs/2612.23815",
+    "url_hash": "99c23bb5cbb772ce1eb40517bbb6e5ea",
+    "source_type": "hackernews"
+  },
+  {
+    "pushed_at": "2026-12-16T19:04:22.152018+00:00",
+    "title": "Micron and Apple expand partnership with American-made memory",
+    "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
+    "url_hash": "15e4442157f95f9f5c89594db4be1871",
+    "source_type": "hackernews"
+  },
+  {
+    "pushed_at": "2026-12-16T19:04:22.152018+00:00",
+    "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+    "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+    "url_hash": "0eb02c85fc4266e550220f72f410f0bd",
+    "source_type": "hackernews"
+  },
+  {
+    "pushed_at": "2026-12-16T19:04:22.152018+00:00",
+    "title": "AI undermines decades of research on effective problem solving",
+    "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+    "url_hash": "93b517f6f44f81e82455c7ebb2dd7127",
+    "source_type": "hackernews"
+  },
+  {
+    "pushed_at": "2026-12-16T19:04:22.152018+00:00",
+    "title": "Building a 3D Chess Game with Animated Characters in Three.js and WebGPU",
+    "url": "https://tympanus.net/codrops/2026/12/16/3d-chess-game-threejs-webgpu/",
+    "url_hash": "65102abf5e39be0960b607865b2d4d18",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-16T19:04:22.152018+00:00",
+    "title": "Build a Bulk File Rename Tool With Python and PyQt",
+    "url": "https://realpython.com/bulk-file-rename-tool-python/",
+    "url_hash": "2aa9e556a64966249f4448f25e27d167",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-16T19:04:22.152018+00:00",
+    "title": "sqlite-utils 4.4",
+    "url": "https://simonwillison.net/2026/Dec/14/sqlite-utils/",
+    "url_hash": "bc0071942d90e0760caa3717a5547a07",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-16T19:04:22.152018+00:00",
+    "title": "How to Use Redis With Python",
+    "url": "https://realpython.com/python-redis/",
+    "url_hash": "dccfe4c3cd2f8896b1f3c078e55bee0d",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-16T19:04:22.152018+00:00",
+    "title": "Opensky – Open-source alternative to OpenAI Skydive",
+    "url": "https://github.com/saadkamal/opensky",
+    "url_hash": "98459c707ed28f62ad3db8fc127cfa44",
+    "source_type": "hackernews",
+    "repo": "saadkamal/opensky"
+  },
+  {
+    "pushed_at": "2026-12-16T19:04:22.152018+00:00",
+    "title": "Build a Contact Book With Python, PyQt, and SQLite",
+    "url": "https://realpython.com/python-contact-book/",
+    "url_hash": "7d21234e2644fd4110f9e5fd314c1d84",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-16T19:04:22.152018+00:00",
+    "title": "Postgres 19's bumpy year, and the best of 2026",
+    "url": "https://postgresweekly.com/issues/678",
+    "url_hash": "3913f9992ec117d58a4a1a4c17f43c52",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-16T19:04:22.152018+00:00",
+    "title": "Python's Counter: The Pythonic Way to Count Objects",
+    "url": "https://realpython.com/python-counter/",
+    "url_hash": "4623943912f3b5287058384504573992",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-16T19:04:22.152018+00:00",
+    "title": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
+    "url": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
+    "url_hash": "a313d68f6fd8f284ef1c50cbfacd9ddb",
+    "source_type": "hackernews"
+  },
+  {
+    "pushed_at": "2026-12-16T19:04:22.152018+00:00",
+    "title": "Hebrew Wikipedia's Erasure of Palestinians",
+    "url": "https://www.tandfonline.com/doi/full/10.1080/14623528.2026.2774869",
+    "url_hash": "aa17e795bc063f42dc5c986561b10150",
+    "source_type": "hackernews"
   }
 ]
