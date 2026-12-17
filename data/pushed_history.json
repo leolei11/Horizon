@@ -17893,5 +17893,145 @@
     "url": "https://www.tandfonline.com/doi/full/10.1080/14623528.2026.2774869",
     "url_hash": "aa17e795bc063f42dc5c986561b10150",
     "source_type": "hackernews"
+  },
+  {
+    "pushed_at": "2026-12-17T15:13:26.506354+00:00",
+    "title": "Quiz: How to Run Parallel AI Agents With Git Worktrees",
+    "url": "https://realpython.com/quizzes/git-worktree-ai-agents/",
+    "url_hash": "5b3eb51bc6bdfefcb70344f8259f4706",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-17T15:13:26.506354+00:00",
+    "title": "Quiz: How to Defend a Python RAG App Against Prompt Injection",
+    "url": "https://realpython.com/quizzes/prompt-injection-python/",
+    "url_hash": "4a0d3e22a1a646c005da62f569eabb36",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-17T15:13:26.506354+00:00",
+    "title": "How Uber Evaluates A Million Agentic Skill Calls Every Month",
+    "url": "https://blog.bytebytego.com/p/how-uber-evaluates-a-million-agentic",
+    "url_hash": "fc232fa59866ac1e4a07a5a4ffe2ee83",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-17T15:13:26.506354+00:00",
+    "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+    "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+    "url_hash": "f2cc550cf54d9a5c257758774f1d4060",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-17T15:13:26.506354+00:00",
+    "title": "Amazon interview questions by Leadership Principle, and how to answer them",
+    "url": "https://dev.to/fourleaf/amazon-interview-questions-by-leadership-principle-and-how-to-answer-them-10bl",
+    "url_hash": "8dd53a51e99898f9af10bd4abd7dc082",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-17T15:13:26.506354+00:00",
+    "title": "How Deutsche Telekom turns conversation into connection",
+    "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+    "url_hash": "2698f3451717584773910f2e53b37c3c",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-17T15:13:26.506354+00:00",
+    "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
+    "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
+    "url_hash": "a7d4b59e4f2dce7998a6244355811813",
+    "source_type": "hackernews"
+  },
+  {
+    "pushed_at": "2026-12-17T15:13:26.506354+00:00",
+    "title": "Upcoming Critical PHP Security Release",
+    "url": "https://www.php.net/archive/2026.php",
+    "url_hash": "9167d291ce785554c5d6cc45821ffea2",
+    "source_type": "hackernews"
+  },
+  {
+    "pushed_at": "2026-12-17T15:13:26.506354+00:00",
+    "title": "Windscribe Is Leaving Canada",
+    "url": "https://windscribe.com/blog/windscribe-is-leaving-canada/",
+    "url_hash": "dbaf8f353c84875e390135ed45ce5dd7",
+    "source_type": "hackernews"
+  },
+  {
+    "pushed_at": "2026-12-17T15:13:26.506354+00:00",
+    "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+    "url": "https://wisdomtable.ai/",
+    "url_hash": "910cec704cd0b922b3b723b169d455c0",
+    "source_type": "hackernews"
+  },
+  {
+    "pushed_at": "2026-12-17T15:13:26.506354+00:00",
+    "title": "datasette 1.0a49",
+    "url": "https://simonwillison.net/2026/Dec/16/datasette/",
+    "url_hash": "c208967fb613d017df496a1386d45379",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-17T15:13:26.506354+00:00",
+    "title": "Is anyone waiting?",
+    "url": "https://dev.to/kayashaolu/is-anyone-waiting-22ek",
+    "url_hash": "b110db332e37443571d7986189206d59",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-17T15:13:26.506354+00:00",
+    "title": "Preventing SQL Injection Attacks With Python",
+    "url": "https://realpython.com/prevent-python-sql-injection/",
+    "url_hash": "db9e3d2ca25855e978d4155c9a7c3aea",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-17T15:13:26.506354+00:00",
+    "title": "Own Your Phone",
+    "url": "https://www.ownyourphone.org/",
+    "url_hash": "9497606b100becae20285bf0ab2ff96a",
+    "source_type": "hackernews"
+  },
+  {
+    "pushed_at": "2026-12-17T15:13:26.506354+00:00",
+    "title": "New on the Creative Web: Browser Games, Design References and Text That Catches Fire",
+    "url": "https://tympanus.net/codrops/2026/12/17/new-on-the-creative-web-1/",
+    "url_hash": "ad2f01bed90c6ccd6cf458eb4dfed0d2",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-17T15:13:26.506354+00:00",
+    "title": "Simplify Complex Numbers With Python",
+    "url": "https://realpython.com/python-complex-numbers/",
+    "url_hash": "ebdcd8da2f8a574421034eb539d891e3",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-17T15:13:26.506354+00:00",
+    "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
+    "url": "https://news.ycombinator.com/item?id=50927980",
+    "url_hash": "de63307388c6d919f67304fa84254cfd",
+    "source_type": "hackernews"
+  },
+  {
+    "pushed_at": "2026-12-17T15:13:26.506354+00:00",
+    "title": "Linux privilege escalation on every kernel from v4.20",
+    "url": "https://seclists.org/oss-sec/2026/q4/1214",
+    "url_hash": "df70da0708d9b9cb0013dcc98aacbe47",
+    "source_type": "hackernews"
+  },
+  {
+    "pushed_at": "2026-12-17T15:13:26.506354+00:00",
+    "title": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
+    "url": "https://www.pgbouncer.org/changelog.html#pgbouncer-126x",
+    "url_hash": "245d48cc5a439f54c721b3784b016c20",
+    "source_type": "hackernews"
+  },
+  {
+    "pushed_at": "2026-12-17T15:13:26.506354+00:00",
+    "title": "TikTok Fined a Record $2B in Europe over 'Addictive Design'",
+    "url": "https://www.nytimes.com/2026/12/17/business/tiktok-europe-fine-addictive-design.html",
+    "url_hash": "0d66eb8bce6b1e17b0b98239a86af0f3",
+    "source_type": "hackernews"
   }
 ]
