@@ -5,279 +5,279 @@ date: 2026-12-17
 lang: zh
 ---
 
-> 从 98 条内容中筛选出 20 条重要资讯。
+> 从 96 条内容中筛选出 20 条重要资讯。
 
 ---
 
 **科技博客**
-1. [tokenizers v1.0.0: Faster. Correct. Everywhere.](#item-tech-blog-1) ⭐️ 8.0/10
-2. [Ask HN: How do I stop getting dumber](#item-tech-blog-2) ⭐️ 7.0/10
-3. [Your Skills Section Is in the Resume. The Parser Still Cannot Find It.](#item-tech-blog-3) ⭐️ 7.0/10
-4. [Building a 3D Chess Game with Animated Characters in Three.js and WebGPU](#item-tech-blog-4) ⭐️ 8.5/10
-5. [Build a Bulk File Rename Tool With Python and PyQt](#item-tech-blog-5) ⭐️ 8.0/10
-6. [sqlite-utils 4.4](#item-tech-blog-6) ⭐️ 8.0/10
-7. [How to Use Redis With Python](#item-tech-blog-7) ⭐️ 8.0/10
-8. [Build a Contact Book With Python, PyQt, and SQLite](#item-tech-blog-8) ⭐️ 6.0/10
-9. [Postgres 19&\#x27;s bumpy year, and the best of 2026](#item-tech-blog-9) ⭐️ 6.0/10
-10. [Python&\#x27;s Counter: The Pythonic Way to Count Objects](#item-tech-blog-10) ⭐️ 6.5/10
+1. [Quiz: How to Run Parallel AI Agents With Git Worktrees](#item-tech-blog-1) ⭐️ 9.0/10
+2. [Quiz: How to Defend a Python RAG App Against Prompt Injection](#item-tech-blog-2) ⭐️ 8.0/10
+3. [How Uber Evaluates A Million Agentic Skill Calls Every Month](#item-tech-blog-3) ⭐️ 8.5/10
+4. [Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation](#item-tech-blog-4) ⭐️ 8.0/10
+5. [Amazon interview questions by Leadership Principle, and how to answer them](#item-tech-blog-5) ⭐️ 7.5/10
+6. [datasette 1.0a49](#item-tech-blog-6) ⭐️ 8.2/10
+7. [Is anyone waiting?](#item-tech-blog-7) ⭐️ 8.0/10
+8. [Preventing SQL Injection Attacks With Python](#item-tech-blog-8) ⭐️ 8.0/10
+9. [New on the Creative Web: Browser Games, Design References and Text That Catches Fire](#item-tech-blog-9) ⭐️ 7.2/10
+10. [Simplify Complex Numbers With Python](#item-tech-blog-10) ⭐️ 7.0/10
 
 **科技新闻**
-1. [How Brex is testing Daybreak to speed up security reviews](#item-tech-news-1) ⭐️ 7.0/10
-2. [Ubiquiti Introduces UniFi Remote and Hardware KVM](#item-tech-news-2) ⭐️ 7.0/10
-3. [OpenAI: Dynamic Weird Machine Programming](#item-tech-news-3) ⭐️ 7.0/10
-4. [Decoupling the Unix Dynamic Linker from the C Library](#item-tech-news-4) ⭐️ 7.0/10
-5. [Micron and Apple expand partnership with American-made memory](#item-tech-news-5) ⭐️ 7.0/10
-6. [Google to pay $1B, let schools opt out of AI mode in FTC settlement](#item-tech-news-6) ⭐️ 7.0/10
-7. [AI undermines decades of research on effective problem solving](#item-tech-news-7) ⭐️ 7.0/10
-8. [Opensky – Open-source alternative to OpenAI Skydive](#item-tech-news-8) ⭐️ 8.0/10
-9. [New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark](#item-tech-news-9) ⭐️ 7.0/10
-10. [Hebrew Wikipedia&\#x27;s Erasure of Palestinians](#item-tech-news-10) ⭐️ 7.0/10
+1. [How Deutsche Telekom turns conversation into connection](#item-tech-news-1) ⭐️ 7.0/10
+2. [Redis confirms breach: 8.4 MB of backups from 26 customer databases taken](#item-tech-news-2) ⭐️ 7.0/10
+3. [Upcoming Critical PHP Security Release](#item-tech-news-3) ⭐️ 7.0/10
+4. [Windscribe Is Leaving Canada](#item-tech-news-4) ⭐️ 7.0/10
+5. [Show HN: I&\#x27;m 80 and built a wisdom playground with AI](#item-tech-news-5) ⭐️ 7.0/10
+6. [Own Your Phone](#item-tech-news-6) ⭐️ 8.0/10
+7. [Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving](#item-tech-news-7) ⭐️ 7.0/10
+8. [Linux privilege escalation on every kernel from v4.20](#item-tech-news-8) ⭐️ 7.0/10
+9. [PgBouncer 1.26.2 fixes 10 CVEs, including login with the password &\#x27;MD5&\#x27;](#item-tech-news-9) ⭐️ 7.0/10
+10. [TikTok Fined a Record $2B in Europe over &\#x27;Addictive Design&\#x27;](#item-tech-news-10) ⭐️ 7.0/10
 
 ---
 
 ## 科技博客
 
 <a id="item-tech-blog-1"></a>
-### [tokenizers v1.0.0: Faster. Correct. Everywhere.](https://huggingface.co/blog/tokenizers-v1-release) ⭐️ 8.0/10
+### [Quiz: How to Run Parallel AI Agents With Git Worktrees](https://realpython.com/quizzes/git-worktree-ai-agents/) ⭐️ 9.0/10
 
-Hugging Face 宣布发布 tokenizers v1.0.0，带来更快、更正确的全局文本分词体验。 来源内容补充：tokenizers v1.0.0: Faster. Correct. Everywhere.
+利用 Git worktrees 隔离并行 AI 编码 Agent 的分支与合并冲突。 来源内容补充：Check your grasp of Git worktrees for running parallel AI coding agents, reviewing their branches, and resolving merge conflicts.
 
-rss · Hugging Face Blog \(Open-Source AI\) · 12月16日 00:00
+rss · Real Python \(Python &amp; Backend\) · 12月17日 12:00
 
 **「下一步」** 查看原始来源，并按官方文档或项目说明核验后再试用。
 
-**标签**: `#AI应用`, `#开源项目`, `#性能优化`
+**标签**: `#AI Agent`, `#Git`, `#开发效率`, `#工作流`
 
 ---
 
 <a id="item-tech-blog-2"></a>
-### [Ask HN: How do I stop getting dumber](https://simonwillison.net/2026/Dec/15/hn-50906511/) ⭐️ 7.0/10
+### [Quiz: How to Defend a Python RAG App Against Prompt Injection](https://realpython.com/quizzes/prompt-injection-python/) ⭐️ 8.0/10
 
-Simon Willison shares thoughts on using AI thoughtfully as a learning accelerator to understand lower-level tech stacks. 来源内容补充：&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50906074\#50906511&quot;&gt;My comment&lt;/a&gt; on &lt;a href=&quot;https://news.ycombinator.com/item?id=50906074&quot;&gt;Ask HN: How do I stop getting dumber&lt;/a&gt; &amp;mdash; Hacker News.&lt;/p&gt;&lt;p&gt;Stay curious.&lt;/p&gt; &lt;p&gt;One of the most impactful pieces of programming advice I ever picked up was from Brad Fitzpatrick, who built LiveJournal \(and memcached and much more\).&lt;/p&gt; &lt;p&gt;In an interview in the &quot;Coders
+通过测验形式探讨 Python RAG 应用中如何防御 Prompt 注入的各种实战策略。 来源内容补充：Test your understanding of prompt injection defenses for Python RAG apps, from escaped delimiters and regex tripwires to stronger prompts and canary checks.
 
-rss · Simon Willison \(AI &amp; Tools\) · 12月15日 15:58
+rss · Real Python \(Python &amp; Backend\) · 12月16日 12:00
 
 **「下一步」** 查看原始来源，并按官方文档或项目说明核验后再试用。
 
-**标签**: `#AI Learning`, `#Developer Growth`, `#Simon Willison`
+**标签**: `#AI`, `#RAG`, `#Python`, `#Security`
 
 ---
 
 <a id="item-tech-blog-3"></a>
-### [Your Skills Section Is in the Resume. The Parser Still Cannot Find It.](https://dev.to/jordanvance/your-skills-section-is-in-the-resume-the-parser-still-cannot-find-it-48l) ⭐️ 7.0/10
+### [How Uber Evaluates A Million Agentic Skill Calls Every Month](https://blog.bytebytego.com/p/how-uber-evaluates-a-million-agentic) ⭐️ 8.5/10
 
-探讨为什么简历解析器常无法正确识别技能栏，并给出使用标准结构与在项目中复用技术栈词汇的修复建议。 来源内容补充：&lt;p&gt;If a resume parser misses skills that are clearly on the page, the problem is usually not that you forgot to list them. The parser may have read the file in the wrong order, failed to recognise the heading, split a two column layout into mixed lines, or looked for the exact wording used in the job posting. A skill can be visible to a person and still be hard for software to place, name, or match. The fix is plain
+Uber 详细解析了他们如何在大规模生产环境中评估和优化每月数百万次的 AI Agent 技能调用。 来源内容补充：In this article, we&amp;\#8217;ll look at how Uber improved AI agent skills.
 
-rss · Dev.to Career \(Resume &amp; Interview\) · 12月16日 17:18
+rss · ByteByteGo \(System Design &amp; Architecture\) · 12月16日 16:30
 
 **「下一步」** 查看原始来源，并按官方文档或项目说明核验后再试用。
 
-**标签**: `#Career`, `#Resume`, `#ATS`
+**标签**: `#Agent 工作流`, `#SaaS 架构`, `#系统设计`
 
 ---
 
 <a id="item-tech-blog-4"></a>
-### [Building a 3D Chess Game with Animated Characters in Three.js and WebGPU](https://tympanus.net/codrops/2026/12/16/3d-chess-game-threejs-webgpu/) ⭐️ 8.5/10
+### [Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation](https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm) ⭐️ 8.0/10
 
-本文分享了如何使用 Three.js 和 WebGPU 从零构建一个包含卡通轮廓、动态草地与国际象棋 AI 的 3D 国际象棋游戏。 来源内容补充：How Little Kingdom Chess was built with Three.js and WebGPU, from toon outlines and trampled grass to animated captures and a chess AI.
+展示使用 8 GB Jetson 驱动真实机器人手臂的仿真与落地方案。 来源内容补充：Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation
 
-rss · Codrops \(CSS Animations &amp; Design\) · 12月16日 13:04
+rss · Hugging Face Blog \(Open-Source AI\) · 12月15日 15:47
 
 **「下一步」** 查看原始来源，并按官方文档或项目说明核验后再试用。
 
-**标签**: `#前端实战`, `#WebGPU`, `#Three.js`
+**标签**: `#开源 AI`, `#机器人`, `#边缘计算`
 
 ---
 
 <a id="item-tech-blog-5"></a>
-### [Build a Bulk File Rename Tool With Python and PyQt](https://realpython.com/bulk-file-rename-tool-python/) ⭐️ 8.0/10
+### [Amazon interview questions by Leadership Principle, and how to answer them](https://dev.to/fourleaf/amazon-interview-questions-by-leadership-principle-and-how-to-answer-them-10bl) ⭐️ 7.5/10
 
-Learn to build a responsive bulk file renaming tool using Python, pathlib, and PyQt with worker threads. 来源内容补充：Build a bulk file rename tool with Python, pathlib, and PyQt. You&\#x27;ll rename files in a worker thread so the GUI stays responsive.
+详细总结了如何根据亚马逊的领导原则（LP）准备行为面试及高频问题回答技巧。 来源内容补充：&lt;h2&gt; Key takeaways &lt;/h2&gt; &lt;p&gt;Amazon interview questions are behavioral, and nearly every one asks you to tell a true story about something you did that shows one of the company&\#x27;s 16 Leadership Principles. Amazon&\#x27;s own interview guide calls the principles &quot;the foundation of every hiring decision&quot;, so spend your prep building stories. You can&\#x27;t guess the exact questions anyway.&lt;/p&gt; &lt;ol&gt; &lt;li&gt;Read the &lt;a href=&quot;https://ato
 
-rss · Real Python \(Python &amp; Backend\) · 12月16日 14:00
+rss · Dev.to Career \(Resume &amp; Interview\) · 12月17日 14:45
 
 **「下一步」** 查看原始来源，并按官方文档或项目说明核验后再试用。
 
-**标签**: `#Python`, `#PyQt`, `#Desktop App`, `#Tutorial`
+**标签**: `#AI 求职`, `#职业发展`
 
 ---
 
 <a id="item-tech-blog-6"></a>
-### [sqlite-utils 4.4](https://simonwillison.net/2026/Dec/14/sqlite-utils/) ⭐️ 8.0/10
+### [datasette 1.0a49](https://simonwillison.net/2026/Dec/16/datasette/) ⭐️ 8.2/10
 
-sqlite-utils 4.4 发布，新增 table.transform\(\) 与 extract\(\) 的 before\_swap 回调支持。 来源内容补充：&lt;p&gt;&lt;strong&gt;Release:&lt;/strong&gt; &lt;a href=&quot;https://github.com/simonw/sqlite-utils/releases/tag/4.4&quot;&gt;sqlite-utils 4.4&lt;/a&gt;&lt;/p&gt; &lt;blockquote&gt; &lt;p&gt;&lt;code&gt;table.transform\(\)&lt;/code&gt; and &lt;code&gt;table.extract\(\)&lt;/code&gt; now accept a &lt;code&gt;before\_swap=&lt;/code&gt; callback. You can use this to &lt;a href=&quot;https://sqlite-utils.datasette.io/en/latest/python-api.html\#python-api-before-swap&quot;&gt;inspect or modify the replacement table&lt;/a&gt; after the rows
+Datasette 1.0a49 发布，引入列提取、新 API 浏览器及增强的权限调试系统。 来源内容补充：&lt;p&gt;&lt;strong&gt;Release:&lt;/strong&gt; &lt;a href=&quot;https://github.com/simonw/datasette/releases/tag/1.0a49&quot;&gt;datasette 1.0a49&lt;/a&gt;&lt;/p&gt; &lt;p&gt;I covered the biggest feature in this release in &lt;a href=&quot;https://simonwillison.net/2026/Dec/14/refactoring-tables/&quot;&gt;this advent video&lt;/a&gt; a couple of days ago: column extraction, allowing you to select one or more columns in a table and extract them out to another table, referenced by a foreign
 
-rss · Simon Willison \(AI &amp; Tools\) · 12月14日 22:41
+rss · Simon Willison \(AI &amp; Tools\) · 12月16日 05:30
 
 **「下一步」** 查看原始来源，并按官方文档或项目说明核验后再试用。
 
-**标签**: `#SQLite`, `#Python`, `#开源项目`, `#数据库`
+**标签**: `#Python`, `#Datasette`, `#API`, `#数据库`
 
 ---
 
 <a id="item-tech-blog-7"></a>
-### [How to Use Redis With Python](https://realpython.com/python-redis/) ⭐️ 8.0/10
+### [Is anyone waiting?](https://dev.to/kayashaolu/is-anyone-waiting-22ek) ⭐️ 8.0/10
 
-通过 redis-py 客户端库学习在 Python 中使用 Redis 的基础命令、哈希、流水线、事务与加密。 来源内容补充：Learn to use Python with Redis through the redis-py client library, from basic commands and hashes to pipelines, transactions, and encryption.
+通过“有没有人等在按钮后”这一核心问题，清晰区分同步服务与异步工作线程的系统设计。 来源内容补充：&lt;p&gt;There are only two ways to do work: now or later.&lt;/p&gt; &lt;p&gt;Now belongs to a service. Someone is waiting, a person tapping a button or another system holding a connection open, so the answer has to come back on the spot. Logging in. Loading a page.&lt;/p&gt; &lt;p&gt;Later belongs to a worker. Nobody is waiting, so the job runs on its own time. Sending the receipt email. Resizing the photo you just uploaded.&lt;/p&gt; &lt;p&gt;Most of the t
 
-rss · Real Python \(Python &amp; Backend\) · 12月16日 14:00
+rss · Dev.to Career \(Resume &amp; Interview\) · 12月17日 14:00
 
 **「下一步」** 查看原始来源，并按官方文档或项目说明核验后再试用。
 
-**标签**: `#Python`, `#Redis`, `#Backend`
+**标签**: `#SaaS`, `#System Design`, `#Backend`
 
 ---
 
 <a id="item-tech-blog-8"></a>
-### [Build a Contact Book With Python, PyQt, and SQLite](https://realpython.com/python-contact-book/) ⭐️ 6.0/10
+### [Preventing SQL Injection Attacks With Python](https://realpython.com/prevent-python-sql-injection/) ⭐️ 8.0/10
 
-学习使用 Python、PyQt GUI 和 SQLite 通过 Model-Vew 架构构建联系人管理应用。 来源内容补充：Build a Python contact book app with a PyQt GUI and an SQLite database, and manage contact data using PyQt&\#x27;s Model-View architecture.
+介绍在 Python 后端开发中通过组合参数化查询来安全防范 SQL 注入攻击的方法。 来源内容补充：Learn how to prevent Python SQL injection attacks by composing queries with parameters and executing them safely in your database.
 
-rss · Real Python \(Python &amp; Backend\) · 12月16日 14:00
+rss · Real Python \(Python &amp; Backend\) · 12月17日 14:00
 
 **「下一步」** 查看原始来源，并按官方文档或项目说明核验后再试用。
 
-**标签**: `#Python`, `#PyQt`, `#SQLite`, `#桌面开发`
+**标签**: `#Python`, `#Backend`, `#Security`
 
 ---
 
 <a id="item-tech-blog-9"></a>
-### [Postgres 19&\#x27;s bumpy year, and the best of 2026](https://postgresweekly.com/issues/678) ⭐️ 6.0/10
+### [New on the Creative Web: Browser Games, Design References and Text That Catches Fire](https://tympanus.net/codrops/2026/12/17/new-on-the-creative-web-1/) ⭐️ 7.2/10
 
-Postgres Weekly 盘点 2026 年度技术趋势与 Postgres 19 的发布亮点。 来源内容补充：&lt;table align=&quot;center&quot; border=&quot;0&quot; cellpadding=&quot;0&quot; cellspacing=&quot;0&quot;&gt; &lt;tr&gt;&lt;td style=&quot;font-size: 15px; line-height: 1.48em;&quot;&gt; &lt;div&gt; &lt;table border=&quot;0&quot; cellpadding=&quot;0&quot; cellspacing=&quot;0&quot;&gt;&lt;tr&gt; &lt;td align=&quot;left&quot; style=&quot;padding-left: 4px; font-size: 15px; line-height: 1.48em;&quot;&gt;&lt;p&gt;\#​678 — December 16, 2026&lt;/p&gt;&lt;/td&gt; &lt;td align=&quot;right&quot; style=&quot;padding-right: 4px; font-size: 15px; line-height: 1.48em;&quot;&gt;&lt;p&gt;&lt;a href=&quot;https://postgresweekly
+Codrops 带来最新创意网页精选，涵盖浏览器游戏、设计参考以及 AI 产品设计系统。 来源内容补充：Our picks from the newest Discover entries, from text selections that catch fire to a design system for AI products.
 
-rss · PostgreSQL Weekly \(Databases &amp; Storage\) · 12月16日 00:00
+rss · Codrops \(CSS Animations &amp; Design\) · 12月17日 14:15
 
 **「下一步」** 查看原始来源，并按官方文档或项目说明核验后再试用。
 
-**标签**: `#PostgreSQL`, `#数据库`, `#后端架构`
+**标签**: `#前端开发`, `#UI设计`, `#创意网页`
 
 ---
 
 <a id="item-tech-blog-10"></a>
-### [Python&\#x27;s Counter: The Pythonic Way to Count Objects](https://realpython.com/python-counter/) ⭐️ 6.5/10
+### [Simplify Complex Numbers With Python](https://realpython.com/python-complex-numbers/) ⭐️ 7.0/10
 
-Python 官方教程详细介绍了如何使用 Counter 来高效统计多个重复对象。 来源内容补充：In this step-by-step tutorial, you&\#x27;ll learn how to use Python&\#x27;s Counter to count several repeated objects at once.
+介绍如何在 Python 中利用复数、极坐标和 cmath 模块解决工程问题。 来源内容补充：Learn to use Python complex numbers in arithmetic, polar coordinates, and the cmath module to solve science and engineering problems.
 
-rss · Real Python \(Python &amp; Backend\) · 12月16日 14:00
+rss · Real Python \(Python &amp; Backend\) · 12月17日 14:00
 
 **「下一步」** 查看原始来源，并按官方文档或项目说明核验后再试用。
 
-**标签**: `#后端`, `#Python`
+**标签**: `#Python`, `#后端`, `#编程实战`
 
 ---
 
 ## 科技新闻
 
 <a id="item-tech-news-1"></a>
-### [How Brex is testing Daybreak to speed up security reviews](https://openai.com/business/customer-stories/brex-daybreak-security-reviews) ⭐️ 7.0/10
+### [How Deutsche Telekom turns conversation into connection](https://openai.com/business/customer-stories/deutsche-telekom-iaw) ⭐️ 7.0/10
 
-Brex 分享使用 OpenAI Daybreak 加速应用安全评审和告警优化的实践案例。 来源内容补充：&lt;p&gt;Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.&lt;/p&gt;
+德意志电信利用 OpenAI 模型与 Codex 在电话中实现实时 AI 翻译的企业案例。 来源内容补充：&lt;p&gt;Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.&lt;/p&gt;
 
 rss · OpenAI News · 12月16日 00:00
 
 **「下一步」** 查看原始来源，并按官方文档或项目说明核验后再试用。
 
-**标签**: `#AI 应用`, `#OpenAI`, `#安全评审`, `#企业落地`
+**标签**: `#AI`, `#Codex`, `#API`
 
 ---
 
 <a id="item-tech-news-2"></a>
-### [Ubiquiti Introduces UniFi Remote and Hardware KVM](https://blog.ui.com/article/introducing-unifi-remote) ⭐️ 7.0/10
+### [Redis confirms breach: 8.4 MB of backups from 26 customer databases taken](https://redis.io/blog/security-incident-redis-development-systems-122026/) ⭐️ 7.0/10
 
-Ubiquiti Introduces UniFi Remote and Hardware KVM
+Redis confirms breach: 8.4 MB of backups from 26 customer databases taken
 
-hackernews · reimertz · 12月16日 12:02 · [社区讨论](https://news.ycombinator.com/item?id=50918356)
+hackernews · wondersky · 12月16日 18:45 · [社区讨论](https://news.ycombinator.com/item?id=50923985)
 
 **「下一步」** 查看原始来源，并按官方文档或项目说明核验后再试用。
 
 ---
 
 <a id="item-tech-news-3"></a>
-### [OpenAI: Dynamic Weird Machine Programming](https://openai.com/index/dynamic-weird-machine-programming/) ⭐️ 7.0/10
+### [Upcoming Critical PHP Security Release](https://www.php.net/archive/2026.php) ⭐️ 7.0/10
 
-OpenAI: Dynamic Weird Machine Programming
+Upcoming Critical PHP Security Release
 
-hackernews · OpenAI News · 12月16日 13:05 · [社区讨论](https://news.ycombinator.com/item?id=50919046)
+hackernews · xd · 12月16日 19:56 · [社区讨论](https://news.ycombinator.com/item?id=50925121)
 
 **「下一步」** 查看原始来源，并按官方文档或项目说明核验后再试用。
 
 ---
 
 <a id="item-tech-news-4"></a>
-### [Decoupling the Unix Dynamic Linker from the C Library](https://arxiv.org/abs/2612.23815) ⭐️ 7.0/10
+### [Windscribe Is Leaving Canada](https://windscribe.com/blog/windscribe-is-leaving-canada/) ⭐️ 7.0/10
 
-Decoupling the Unix Dynamic Linker from the C Library
+Windscribe Is Leaving Canada
 
-hackernews · mfrw · 12月16日 14:01 · [社区讨论](https://news.ycombinator.com/item?id=50919789)
+hackernews · sdko · 12月16日 22:05 · [社区讨论](https://news.ycombinator.com/item?id=50926931)
 
 **「下一步」** 查看原始来源，并按官方文档或项目说明核验后再试用。
 
 ---
 
 <a id="item-tech-news-5"></a>
-### [Micron and Apple expand partnership with American-made memory](https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/) ⭐️ 7.0/10
+### [Show HN: I&\#x27;m 80 and built a wisdom playground with AI](https://wisdomtable.ai/) ⭐️ 7.0/10
 
-Micron and Apple expand partnership with American-made memory
+Hi HN. I&amp;\#x27;m 80. Over a long life I&amp;\#x27;ve been a tailor, co-founded The Farm community in Tennessee and The Book Publishing Company, and spent six decades practicing Zen in Suzuki Roshi&amp;\#x27;s lineage. I&amp;\#x27;m not a programmer. I built this over a few months on my iPad, by talking it through with Claude.&lt;p&gt;The id 来源内容补充：Hi HN. I&amp;\#x27;m 80. Over a long life I&amp;\#x27;ve been a tailor, co-founded The Farm community in Tennessee and The Book Publishing Company, and spent six decades practicing Zen in Suzuki Roshi&amp;\#x27;s lineage. I&amp;\#x27;m not a programmer. I built this over a few months on my iPad, by talking it through with Claude.&lt;p&gt;The idea is simple: bring a real question, choose up to ten voices from 79 \(the Buddha, Jesus, Marcus Aure
 
-hackernews · frizlab · 12月16日 14:29 · [社区讨论](https://news.ycombinator.com/item?id=50920167)
+hackernews · pmandelstein · 12月16日 23:02 · [社区讨论](https://news.ycombinator.com/item?id=50927560)
 
 **「下一步」** 查看原始来源，并按官方文档或项目说明核验后再试用。
 
 ---
 
 <a id="item-tech-news-6"></a>
-### [Google to pay $1B, let schools opt out of AI mode in FTC settlement](https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/) ⭐️ 7.0/10
+### [Own Your Phone](https://www.ownyourphone.org/) ⭐️ 8.0/10
 
-Google to pay $1B, let schools opt out of AI mode in FTC settlement
+探讨通过开源系统让用户掌控手机硬件与安全更新的项目。 来源内容补充：Own Your Phone
 
-hackernews · malshe · 12月16日 15:54 · [社区讨论](https://news.ycombinator.com/item?id=50921426)
+hackernews · todsacerdoti · 12月16日 19:58 · [社区讨论](https://news.ycombinator.com/item?id=50925154)
 
 **「下一步」** 查看原始来源，并按官方文档或项目说明核验后再试用。
+
+**标签**: `#开源`, `#系统安全`, `#独立开发`
 
 ---
 
 <a id="item-tech-news-7"></a>
-### [AI undermines decades of research on effective problem solving](https://www.fast.ai/posts/2026-12-09-problem-finding/) ⭐️ 7.0/10
+### [Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving](https://news.ycombinator.com/item?id=50927980) ⭐️ 7.0/10
 
-AI undermines decades of research on effective problem solving
+According to the Canadian Civil Liberties Association, the bill lets the government order any digital service–your messaging apps, smart home devices, your laptop or your phone–to build surveillance tools into their products without judicial authorization, and companies could be forced to track every single person’s lo 来源内容补充：According to the Canadian Civil Liberties Association, the bill lets the government order any digital service–your messaging apps, smart home devices, your laptop or your phone–to build surveillance tools into their products without judicial authorization, and companies could be forced to track every single person’s location, who they interacted with, and what apps they use, and keep it all for up to 6 months. No jud
 
-hackernews · eigenBasis · 12月16日 16:23 · [社区讨论](https://news.ycombinator.com/item?id=50921804)
+hackernews · slopinthebag · 12月16日 23:44
 
 **「下一步」** 查看原始来源，并按官方文档或项目说明核验后再试用。
 
 ---
 
 <a id="item-tech-news-8"></a>
-### [Opensky – Open-source alternative to OpenAI Skydive](https://github.com/saadkamal/opensky) ⭐️ 8.0/10
+### [Linux privilege escalation on every kernel from v4.20](https://seclists.org/oss-sec/2026/q4/1214) ⭐️ 7.0/10
 
-Opensky 是一个开源的 OpenAI Skydive 替代品，由多个贡献者在短时间内共同开发。 来源内容补充：Opensky – Open-source alternative to OpenAI Skydive
+&lt;a href=&quot;https:&amp;\#x2F;&amp;\#x2F;agus.red&amp;\#x2F;DirtyWrap&quot; rel=&quot;nofollow&quot;&gt;https:&amp;\#x2F;&amp;\#x2F;agus.red&amp;\#x2F;DirtyWrap&lt;/a&gt;
 
-hackernews · alfanick · 12月16日 15:19 · [社区讨论](https://news.ycombinator.com/item?id=50920909)
+hackernews · MarcScott · 12月17日 00:04 · [社区讨论](https://news.ycombinator.com/item?id=50928210)
 
 **「下一步」** 查看原始来源，并按官方文档或项目说明核验后再试用。
-
-**标签**: `#GitHub开源`, `#全栈开发`, `#SaaS架构`
 
 ---
 
 <a id="item-tech-news-9"></a>
-### [New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark](https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark) ⭐️ 7.0/10
+### [PgBouncer 1.26.2 fixes 10 CVEs, including login with the password &\#x27;MD5&\#x27;](https://www.pgbouncer.org/changelog.html#pgbouncer-126x) ⭐️ 7.0/10
 
-New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark
+PgBouncer 1.26.2 fixes 10 CVEs, including login with the password &\#x27;MD5&\#x27;
 
-hackernews · danvdb · 12月16日 16:53 · [社区讨论](https://news.ycombinator.com/item?id=50922254)
+hackernews · wondersky · 12月17日 01:12 · [社区讨论](https://news.ycombinator.com/item?id=50928992)
 
 **「下一步」** 查看原始来源，并按官方文档或项目说明核验后再试用。
 
 ---
 
 <a id="item-tech-news-10"></a>
-### [Hebrew Wikipedia&\#x27;s Erasure of Palestinians](https://www.tandfonline.com/doi/full/10.1080/14623528.2026.2774869) ⭐️ 7.0/10
+### [TikTok Fined a Record $2B in Europe over &\#x27;Addictive Design&\#x27;](https://www.nytimes.com/2026/12/17/business/tiktok-europe-fine-addictive-design.html) ⭐️ 7.0/10
 
-Hebrew Wikipedia&\#x27;s Erasure of Palestinians
+TikTok Fined a Record $2B in Europe over &\#x27;Addictive Design&\#x27;
 
-hackernews · slowin · 12月16日 17:57 · [社区讨论](https://news.ycombinator.com/item?id=50923220)
+hackernews · crivabene · 12月17日 11:25 · [社区讨论](https://news.ycombinator.com/item?id=50934184)
 
 **「下一步」** 查看原始来源，并按官方文档或项目说明核验后再试用。
 
