@@ -18033,5 +18033,146 @@
     "url": "https://www.nytimes.com/2026/12/17/business/tiktok-europe-fine-addictive-design.html",
     "url_hash": "0d66eb8bce6b1e17b0b98239a86af0f3",
     "source_type": "hackernews"
+  },
+  {
+    "pushed_at": "2026-12-18T15:07:55.490206+00:00",
+    "title": "Mistral 5 Nano and Flash",
+    "url": "https://mistral.ai/news/mistral-5/",
+    "url_hash": "3bf131c3584079c4cc15b50033adf914",
+    "source_type": "hackernews"
+  },
+  {
+    "pushed_at": "2026-12-18T15:07:55.490206+00:00",
+    "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
+    "url": "https://github.com/web-casa/divemakeup",
+    "url_hash": "2c72a38575fc728391ff8416860a4592",
+    "source_type": "hackernews",
+    "repo": "web-casa/divemakeup"
+  },
+  {
+    "pushed_at": "2026-12-18T15:07:55.490206+00:00",
+    "title": "llm-openai-via-codex 0.1a1",
+    "url": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
+    "url_hash": "339d42a4a9c5851265c2e69343d6f6b0",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-18T15:07:55.490206+00:00",
+    "title": "datasette-enrichments 0.7a0",
+    "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
+    "url_hash": "d2c541461384b9362dd84f5e8662a5cb",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-18T15:07:55.490206+00:00",
+    "title": "How to Run Parallel AI Agents With Git Worktrees",
+    "url": "https://realpython.com/git-worktree-ai-agents/",
+    "url_hash": "86aa6f67cb5fb3301df9bfd65e320f9b",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-18T15:07:55.490206+00:00",
+    "title": "How to Handle Errors and Retries in n8n Workflows",
+    "url": "https://www.freecodecamp.org/news/n8n-error-handling-and-retries/",
+    "url_hash": "7f2e9a73fec3e547e4848126b0b699a7",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-18T15:07:55.490206+00:00",
+    "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+    "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+    "url_hash": "bd02d047a25034947a59087abf7b3bf3",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-18T15:07:55.490206+00:00",
+    "title": "I tested 8 resume layouts against 3 ATS parsers. Two columns lost up to half the bullets.",
+    "url": "https://dev.to/sumanthchary/i-tested-8-resume-layouts-against-3-ats-parsers-two-columns-lost-up-to-half-the-bullets-2g49",
+    "url_hash": "2d3047a7b8e66f24ebe53628fa21ea61",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-18T15:07:55.490206+00:00",
+    "title": "We read all 91 winning projects from 9 Devpost hackathons. Here is what they had in common.",
+    "url": "https://dev.to/arknetdigital/we-read-all-91-winning-projects-from-9-devpost-hackathons-here-is-what-they-had-in-common-4ada",
+    "url_hash": "c7685695c4b80a5c957a488c15850c83",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-18T15:07:55.490206+00:00",
+    "title": "SmolSwarm: learning to collaborate through self-distillation",
+    "url": "https://huggingface.co/blog/smolswarm",
+    "url_hash": "13bea05a421d77f5e990c790b989480b",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-18T15:07:55.490206+00:00",
+    "title": "Goodbye Electron: Native desktop and web on Rune",
+    "url": "https://opencode.ai/changelog/v2.6.0",
+    "url_hash": "afe5173785e963b8c486bfbbb91b2898",
+    "source_type": "hackernews"
+  },
+  {
+    "pushed_at": "2026-12-18T15:07:55.490206+00:00",
+    "title": "My first hardware project in Shenzhen",
+    "url": "https://livingmechanisms.com/blog/piaf-in-shenzhen/",
+    "url_hash": "a5f06482966c07b6a8fd802c825a2a00",
+    "source_type": "hackernews"
+  },
+  {
+    "pushed_at": "2026-12-18T15:07:55.490206+00:00",
+    "title": "Magnolia, a free post-quantum CA operated in Europe",
+    "url": "https://blog.magnolia-ca.eu/hello/",
+    "url_hash": "50ac6ddb5b014f61f58bb2c15766c0d7",
+    "source_type": "hackernews"
+  },
+  {
+    "pushed_at": "2026-12-18T15:07:55.490206+00:00",
+    "title": "Technology as Emotion: Building the Emotion Agency Website as a Single World",
+    "url": "https://tympanus.net/codrops/2026/12/18/emotion-agency/",
+    "url_hash": "160af489d62b604eb4d1bc9e9d805009",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-18T15:07:55.490206+00:00",
+    "title": "Remixable Scrollytelling With Animation Timelines",
+    "url": "https://css-tricks.com/scrollytelling-css-animation-timelines/",
+    "url_hash": "6a9fa182654b99c3c149fbb6e808317b",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-18T15:07:55.490206+00:00",
+    "title": "FanOut and FanIn: Two Shapes of Distribution",
+    "url": "https://blog.bytebytego.com/p/fanout-and-fanin-two-shapes-of-distribution",
+    "url_hash": "3597771d77e006e65e7252a88ef3f3a1",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-18T15:07:55.490206+00:00",
+    "title": "Build a Blog Using Django, GraphQL, and Vue",
+    "url": "https://realpython.com/python-django-blog/",
+    "url_hash": "ebf59a974e7bbaea39c74477d6576144",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-18T15:07:55.490206+00:00",
+    "title": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)",
+    "url": "https://simonwillison.net/2026/Dec/17/datasette-paper/",
+    "url_hash": "ec9808d1463de79099d324899e7945f4",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-18T15:07:55.490206+00:00",
+    "title": "The second sentence",
+    "url": "https://dev.to/kayashaolu/the-second-sentence-1d0l",
+    "url_hash": "faaa7aabb05635ecb3465d0734c00d9f",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-18T15:07:55.490206+00:00",
+    "title": "White-label web development: how it works for agencies",
+    "url": "https://dev.to/growvatech/white-label-web-development-how-it-works-for-agencies-4c8j",
+    "url_hash": "82552514707204dcec8ab1d717377736",
+    "source_type": "rss"
   }
 ]
