@@ -18316,5 +18316,147 @@
     "url": "https://realpython.com/quizzes/prevent-python-sql-injection/",
     "url_hash": "ace2fe5a2e93aae9e7d65b78c16b63ce",
     "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-20T14:38:17.177989+00:00",
+    "title": "Greenhouse job boards expose the application form of every job. Here is how to read it.",
+    "url": "https://dev.to/rowline_data/greenhouse-job-boards-expose-the-application-form-of-every-job-here-is-how-to-read-it-26e4",
+    "url_hash": "a69a6ac444b46d466dbb6d12eec5d36c",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-20T14:38:17.177989+00:00",
+    "title": "Which Y Combinator startups started hiring this week: 367 new jobs from their public job boards (11-18 Dec 2026)",
+    "url": "https://dev.to/dryrunstudio/which-y-combinator-startups-started-hiring-this-week-367-new-jobs-from-their-public-job-boards-i8i",
+    "url_hash": "faabd2b52cf3fb391717316cd22bf686",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-20T14:38:17.177989+00:00",
+    "title": "Tech job market this week: salaries and hiring in 4 markets (2026-W51)",
+    "url": "https://dev.to/mftira/tech-job-market-this-week-salaries-and-hiring-in-4-markets-2026-w51-4hom",
+    "url_hash": "a0ff4dadf82c7fec980edf1aeec58453",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-20T14:38:17.177989+00:00",
+    "title": "Quoting Maciej Cegłowski",
+    "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
+    "url_hash": "6dfc2dbbb25bbb5d2ead98e140d24ce7",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-20T14:38:17.177989+00:00",
+    "title": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
+    "url": "https://simonwillison.net/2026/Dec/18/search-open-data-portals/",
+    "url_hash": "348cca4708c9a504628097f0c0d197c0",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-20T14:38:17.177989+00:00",
+    "title": "datasette-import-from-url 0.1a1",
+    "url": "https://simonwillison.net/2026/Dec/18/datasette-import-from-url/",
+    "url_hash": "706e031d2d79759b84749545c356c016",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-20T14:38:17.177989+00:00",
+    "title": "datasette-open-data-search 0.1a0",
+    "url": "https://simonwillison.net/2026/Dec/18/datasette-open-data-search/",
+    "url_hash": "0c13730aa949ac46833cc9290d13d4ce",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-20T14:38:17.177989+00:00",
+    "title": "ijson-pyodide 3.6.0.post1",
+    "url": "https://simonwillison.net/2026/Dec/18/ijson-pyodide/",
+    "url_hash": "8914157b22038c0d2704f68eaea6369c",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-20T14:38:17.177989+00:00",
+    "title": "Do you understand the code you ship?",
+    "url": "https://dev.to/kayashaolu/do-you-understand-the-code-you-ship-3g2e",
+    "url_hash": "3ec1a132296bc39cd0911c8e5019acb7",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-20T14:38:17.177989+00:00",
+    "title": "How to Estimate a Freelance Web Project Without Underpricing Yourself",
+    "url": "https://dev.to/loxala_1b562f0de9d5/how-to-estimate-a-freelance-web-project-without-underpricing-yourself-jif",
+    "url_hash": "e6d7846842563fdf7199f949ac1cf417",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-20T14:38:17.177989+00:00",
+    "title": "Show HN: A web browser for going down rabbit holes",
+    "url": "https://news.ycombinator.com/item?id=50975131",
+    "url_hash": "b8fb0e722a44c081543701d933ea54cc",
+    "source_type": "hackernews"
+  },
+  {
+    "pushed_at": "2026-12-20T14:38:17.177989+00:00",
+    "title": "TypeScript's new Content Mapper API is a big deal",
+    "url": "https://colinhacks.com/essays/typescript-content-mappers",
+    "url_hash": "4fd976b79b8f52bf956e0eecb9e81e93",
+    "source_type": "hackernews"
+  },
+  {
+    "pushed_at": "2026-12-20T14:38:17.177989+00:00",
+    "title": "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
+    "url": "https://github.com/gianklug/esp-dect",
+    "url_hash": "c2c50aac4124c7c1b1425f0b6c413aef",
+    "source_type": "hackernews",
+    "repo": "gianklug/esp-dect"
+  },
+  {
+    "pushed_at": "2026-12-20T14:38:17.177989+00:00",
+    "title": "Python's deque: Implement Efficient Queues and Stacks",
+    "url": "https://realpython.com/python-deque/",
+    "url_hash": "5d13e44b3571199d70a962ac8b22698d",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-20T14:38:17.177989+00:00",
+    "title": "pytest Tutorial: Effective Python Testing",
+    "url": "https://realpython.com/pytest-python-testing/",
+    "url_hash": "321f64456ee51bf594706b69d92ae312",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-20T14:38:17.177989+00:00",
+    "title": "Quiz: Django Migrations: A Primer",
+    "url": "https://realpython.com/quizzes/django-migrations-a-primer/",
+    "url_hash": "67ce95910ec041828c4986dd4674b8f5",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-20T14:38:17.177989+00:00",
+    "title": "Before your next side project, write the list of what you won't build",
+    "url": "https://dev.to/bzucker4/before-your-next-side-project-write-the-list-of-what-you-wont-build-55b0",
+    "url_hash": "0813c24436f3672adc127c1fc60e0d7b",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-20T14:38:17.177989+00:00",
+    "title": "Getting Started With Testing in Python",
+    "url": "https://realpython.com/python-testing/",
+    "url_hash": "e35e85fb170e40ff726229c46ca8a52b",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-20T14:38:17.177989+00:00",
+    "title": "Quiz: Asynchronous Tasks With Django and Celery",
+    "url": "https://realpython.com/quizzes/asynchronous-tasks-with-django-and-celery/",
+    "url_hash": "316a9bbd9340e06591347477ba8e8239",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-20T14:38:17.177989+00:00",
+    "title": "Block Anthropic traffic from your websites",
+    "url": "https://github.com/LEXUGE/robotic",
+    "url_hash": "e639f4ce200875673187c458edae3e96",
+    "source_type": "hackernews",
+    "repo": "lexuge/robotic"
   }
 ]
