@@ -18458,5 +18458,145 @@
     "url_hash": "e639f4ce200875673187c458edae3e96",
     "source_type": "hackernews",
     "repo": "lexuge/robotic"
+  },
+  {
+    "pushed_at": "2026-12-21T18:01:12.823381+00:00",
+    "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
+    "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+    "url_hash": "7dfe0f2645c8cb2f31ed59ace88d71bb",
+    "source_type": "hackernews"
+  },
+  {
+    "pushed_at": "2026-12-21T18:01:12.823381+00:00",
+    "title": "ActionMeshV2: Self-Supervised 3D Shape Factorization for Long 4D Generation",
+    "url": "https://actionmeshv2.rsabathier.com/",
+    "url_hash": "759e9975695c1c050e7265839da53cc7",
+    "source_type": "hackernews"
+  },
+  {
+    "pushed_at": "2026-12-21T18:01:12.823381+00:00",
+    "title": "Django Templates: Built-in Tags and Filters",
+    "url": "https://realpython.com/django-templates-tags-filters/",
+    "url_hash": "87a7800853035c301d848f729e9b7aaf",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-21T18:01:12.823381+00:00",
+    "title": "AI Red Teaming in Python: Attack Your LLM Agent With PyRIT",
+    "url": "https://realpython.com/ai-red-teaming/",
+    "url_hash": "85359ac61dc71b52f73a67bd6d2b60bb",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-21T18:01:12.823381+00:00",
+    "title": "The next generation of game development",
+    "url": "https://openai.com/index/next-generation-game-development",
+    "url_hash": "0b22b90d4ddf7cea5329bea82749f222",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-21T18:01:12.823381+00:00",
+    "title": "How to Check If Your Resume Is ATS-Friendly Using Python and pdftotext",
+    "url": "https://dev.to/thesolutionhub/how-to-check-if-your-resume-is-ats-friendly-using-python-and-pdftotext-1g6e",
+    "url_hash": "f0e7fbbeef479d1e1960bcb9d6dc1282",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-21T18:01:12.823381+00:00",
+    "title": "招聘板已有 251 家公司 — 12 月 20 日新增八家云与托管雇主",
+    "url": "https://dev.to/bill_zuo_921a4a2d393c9d32/zhao-pin-ban-yi-you-251-jia-gong-si-12-yue-20-ri-xin-zeng-ba-jia-yun-yu-tuo-guan-gu-zhu-7ef",
+    "url_hash": "ee51a8cba975646a21a9131c3ff76694",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-21T18:01:12.823381+00:00",
+    "title": "4,337 GitHub Contributions in 2026: What Consistent Building Actually Taught Me",
+    "url": "https://dev.to/desmath3/4337-github-contributions-in-2026-what-consistent-building-actually-taught-me-1d22",
+    "url_hash": "079227da676f49e8d38b5fdc5404a6fc",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-21T18:01:12.823381+00:00",
+    "title": "Python Descriptors: An Introduction",
+    "url": "https://realpython.com/python-descriptors/",
+    "url_hash": "bdfdcff3ed84621d8be37f561523a972",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-21T18:01:12.823381+00:00",
+    "title": "How to Add Picture-in-Picture to a Flutter Video Call on Android and iOS",
+    "url": "https://www.freecodecamp.org/news/how-to-add-picture-in-picture-to-a-flutter-video-call-on-android-and-ios/",
+    "url_hash": "8ae44eb60f7421936e0a86850448da58",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-21T18:01:12.823381+00:00",
+    "title": "The <datasette-lite> Web Component (Datasette Advent Day 20)",
+    "url": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
+    "url_hash": "ea331ff96574c7c1adf6a73c3ecb769c",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-21T18:01:12.823381+00:00",
+    "title": "The 2027 Schedule C Expense Categories Checklist for 1099 Freelancers (Plus Free Starter Pack)",
+    "url": "https://dev.to/sololedger2027/the-2027-schedule-c-expense-categories-checklist-for-1099-freelancers-plus-free-starter-pack-431l",
+    "url_hash": "cba92e96686133ae6847c5b9a453379c",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-21T18:01:12.823381+00:00",
+    "title": "Put Your Portfolio Online Tonight: One HTML File, Free Hosting, No Build Tools",
+    "url": "https://dev.to/devrajraisal/put-your-portfolio-online-tonight-one-html-file-free-hosting-no-build-tools-kbb",
+    "url_hash": "cdb7459822e8c7bca35f9f361b46f58b",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-21T18:01:12.823381+00:00",
+    "title": "203,152 jobs. 86 vs 7. The AI numbers on the record.",
+    "url": "https://dev.to/careerguardai/203152-jobs-86-vs-7-the-ai-numbers-on-the-record-1kbo",
+    "url_hash": "c6b646be5187a8c8aca58ee9c0b5a159",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-21T18:01:12.823381+00:00",
+    "title": "How to write projects on your resume (with before and after examples)",
+    "url": "https://dev.to/utkarsh212/how-to-write-projects-on-your-resume-with-before-and-after-examples-2iog",
+    "url_hash": "209ea1435bc337d7081ff3ce14eca69d",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-21T18:01:12.823381+00:00",
+    "title": "Designing for Memory: 197 Historias Ilustradas, from Book to Web",
+    "url": "https://tympanus.net/codrops/2026/12/21/197-historias-ilustradas/",
+    "url_hash": "75bf509417ccb2d1ee0d89d380108014",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-21T18:01:12.823381+00:00",
+    "title": "Linear Algebra in Python: Matrix Inverses and Least Squares",
+    "url": "https://realpython.com/python-linear-algebra/",
+    "url_hash": "e9bbcbd0671d87943f92f7a5611ed14f",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-21T18:01:12.823381+00:00",
+    "title": "Quiz: Using Python datetime to Work With Dates and Times",
+    "url": "https://realpython.com/quizzes/python-datetime/",
+    "url_hash": "78dd1ea64fd33453c85048d601b9ea41",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-21T18:01:12.823381+00:00",
+    "title": "Using the \"not\" Boolean Operator in Python",
+    "url": "https://realpython.com/python-not-operator/",
+    "url_hash": "47f7987cdc053b00ab6b694d307ed3be",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-21T18:01:12.823381+00:00",
+    "title": "I turned 1,900 real interview reports into a Claude connector",
+    "url": "https://dev.to/adarsh_sharma_0fc3becbc75/i-turned-1900-real-interview-reports-into-a-claude-connector-lga",
+    "url_hash": "ad83e90390a1c57dcf855c5a22fe70b7",
+    "source_type": "rss"
   }
 ]
