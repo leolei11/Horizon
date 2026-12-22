@@ -18598,5 +18598,145 @@
     "url": "https://dev.to/adarsh_sharma_0fc3becbc75/i-turned-1900-real-interview-reports-into-a-claude-connector-lga",
     "url_hash": "ad83e90390a1c57dcf855c5a22fe70b7",
     "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-22T15:59:15.777308+00:00",
+    "title": "Bosch launches official heat pump APIs for local and remote access",
+    "url": "https://developer.bosch-homecomfortgroup.com/",
+    "url_hash": "99bf0f1a19c2bf73ebdc4e6e00eec177",
+    "source_type": "hackernews"
+  },
+  {
+    "pushed_at": "2026-12-22T15:59:15.777308+00:00",
+    "title": "Kimi K3.2 Flash",
+    "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+    "url_hash": "4f3bda3049c3d093a81db16c592b52ef",
+    "source_type": "hackernews"
+  },
+  {
+    "pushed_at": "2026-12-22T15:59:15.777308+00:00",
+    "title": "Upload your agent logs to accelerate open-source LLM research",
+    "url": "https://commontraces.org/",
+    "url_hash": "bb68c9678081970df5a526408bf312b9",
+    "source_type": "hackernews"
+  },
+  {
+    "pushed_at": "2026-12-22T15:59:15.777308+00:00",
+    "title": "A Little Gift: Inboxctl",
+    "url": "https://xlii.space/eng/little-gift-inboxctl/",
+    "url_hash": "9ed2ed614f8bf29b376e56439afa2706",
+    "source_type": "hackernews"
+  },
+  {
+    "pushed_at": "2026-12-22T15:59:15.777308+00:00",
+    "title": "Show HN: Free EU stock prices API thanks to EU reg. MiFID II",
+    "url": "https://sparcero.com/apis/eu-uk-exchanges/",
+    "url_hash": "e4342d5eb351fa85c62fa39cf76c9565",
+    "source_type": "hackernews"
+  },
+  {
+    "pushed_at": "2026-12-22T15:59:15.777308+00:00",
+    "title": "Python's zipfile: Manipulate Your ZIP Files Efficiently",
+    "url": "https://realpython.com/python-zipfile/",
+    "url_hash": "570e98fdf4240d0beb9cbd8decf0d9ff",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-22T15:59:15.777308+00:00",
+    "title": "Build a Social Network With Django – Part 1",
+    "url": "https://realpython.com/django-social-network-1/",
+    "url_hash": "83c89f1dfeb078dbd6d85f794ee3749f",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-22T15:59:15.777308+00:00",
+    "title": "Django Templates: Implementing Custom Tags and Filters",
+    "url": "https://realpython.com/django-template-custom-tags-filters/",
+    "url_hash": "3889e779df3de97f5f44adf0cf05c8a1",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-22T15:59:15.777308+00:00",
+    "title": "Build and Submit HTML Forms With Django – Part 4",
+    "url": "https://realpython.com/django-social-forms-4/",
+    "url_hash": "40fc3833e855852b3aa1cf2e0d7a200f",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-22T15:59:15.777308+00:00",
+    "title": "Quiz: AI Red Teaming in Python: Attack Your LLM Agent With PyRIT",
+    "url": "https://realpython.com/quizzes/ai-red-teaming/",
+    "url_hash": "54af06e9d81ed20b3b8f54aa08ff1735",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-22T15:59:15.777308+00:00",
+    "title": "Datasette Files (Datasette Advent Day 21)",
+    "url": "https://simonwillison.net/2026/Dec/21/datasette-files/",
+    "url_hash": "5601836b482fe2c9408e6d41442b9d24",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-22T15:59:15.777308+00:00",
+    "title": "The Real Cost Drivers in Web Development: Scope, Integrations, and Maintenance",
+    "url": "https://dev.to/nexus_digital_solutions/the-real-cost-drivers-in-web-development-scope-integrations-and-maintenance-5320",
+    "url_hash": "952877c84f7ec36263ea4ade43d80b6b",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-22T15:59:15.777308+00:00",
+    "title": "Senior Remote SWE Roles Hiring Now - 2 Pay $150k+ (Dec 22)",
+    "url": "https://dev.to/crackr/senior-remote-swe-roles-hiring-now-2-pay-150k-dec-22-4e03",
+    "url_hash": "8dc17687bb2d4408ed9bc21694479398",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-22T15:59:15.777308+00:00",
+    "title": "Helpdesk Ticket Triage: 5 Questions That Stop the Back-and-Forth (MFA, Printer Queue, DNS)",
+    "url": "https://dev.to/debysupport/helpdesk-ticket-triage-5-questions-that-stop-the-back-and-forth-mfa-printer-queue-dns-1974",
+    "url_hash": "6104e7b1461630630d263bedfc75c721",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-22T15:59:15.777308+00:00",
+    "title": "Furniture, not Jenga: design so one vendor can't take down your stack",
+    "url": "https://dev.to/jason_spight/furniture-not-jenga-design-so-one-vendor-cant-take-down-your-stack-30o2",
+    "url_hash": "673d218ca52f10cfd797672fa7377792",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-22T15:59:15.777308+00:00",
+    "title": "What 16 years of running one SaaS taught me",
+    "url": "https://dev.to/freshstore/what-16-years-of-running-one-saas-taught-me-1b2j",
+    "url_hash": "5c7147e2b4c7f11d6ce9390d0d3ab499",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-22T15:59:15.777308+00:00",
+    "title": "The client said yes to your proposal. Here's what to send before you start work",
+    "url": "https://dev.to/opspack/the-client-said-yes-to-your-proposal-heres-what-to-send-before-you-start-work-37e0",
+    "url_hash": "c486573dbcf04510c2534539c0acbe34",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-22T15:59:15.777308+00:00",
+    "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+    "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+    "url_hash": "fc237acb4e79f27c8dec16bbd45a5b15",
+    "source_type": "hackernews"
+  },
+  {
+    "pushed_at": "2026-12-22T15:59:15.777308+00:00",
+    "title": "Astra Refuses to Write Code",
+    "url": "https://news.ycombinator.com/item?id=51004152",
+    "url_hash": "2ddb016d79ef8f3b827ec31d6277af04",
+    "source_type": "hackernews"
+  },
+  {
+    "pushed_at": "2026-12-22T15:59:15.777308+00:00",
+    "title": "Quiz: HTTP Requests With Python's urllib.request",
+    "url": "https://realpython.com/quizzes/python-urllib-request/",
+    "url_hash": "32006ca19415e3f28077f6f38cd2f86d",
+    "source_type": "rss"
   }
 ]
