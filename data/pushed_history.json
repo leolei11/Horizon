@@ -18738,5 +18738,147 @@
     "url": "https://realpython.com/quizzes/python-urllib-request/",
     "url_hash": "32006ca19415e3f28077f6f38cd2f86d",
     "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-23T15:54:31.752383+00:00",
+    "title": "The UK Web Archive: continuing our work behind the scenes",
+    "url": "https://www.bl.uk/stories/blogs/posts/the-uk-web-archive-continuing-our-work-behind-the-scenes",
+    "url_hash": "de413e383ca64ab8cbfbc53b1ca24acc",
+    "source_type": "hackernews"
+  },
+  {
+    "pushed_at": "2026-12-23T15:54:31.752383+00:00",
+    "title": "Moonshot Kimi 3.2 Flash",
+    "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+    "url_hash": "d23f58f569a3b2d6bb45c77a7a1b0e26",
+    "source_type": "hackernews"
+  },
+  {
+    "pushed_at": "2026-12-23T15:54:31.752383+00:00",
+    "title": "Ask HN: What is your experience with DeepSeek harness?",
+    "url": "https://news.ycombinator.com/item?id=51021542",
+    "url_hash": "b95fc506facb554dd5ac636cbd449895",
+    "source_type": "hackernews"
+  },
+  {
+    "pushed_at": "2026-12-23T15:54:31.752383+00:00",
+    "title": "Using GitHub from IPv6-only hosts",
+    "url": "https://bitblueten.de/posts/2026-01-24-github-ipv6/",
+    "url_hash": "332bac8c594d1e4e9d4877eceff385e4",
+    "source_type": "hackernews"
+  },
+  {
+    "pushed_at": "2026-12-23T15:54:31.752383+00:00",
+    "title": "From Blender to the Browser: The Paper, Ribbons and 3D Behind Clipo’s Homepage",
+    "url": "https://tympanus.net/codrops/2026/12/23/clipo/",
+    "url_hash": "0f405682699a85134365610c5973ebf9",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-23T15:54:31.752383+00:00",
+    "title": "AI Agent Memory in Python: A Primer",
+    "url": "https://realpython.com/ai-agent-memory/",
+    "url_hash": "beacc4f538ce7d069baf343cffa6f5e4",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-23T15:54:31.752383+00:00",
+    "title": "Null in Python: Understanding Python's NoneType Object",
+    "url": "https://realpython.com/null-in-python/",
+    "url_hash": "7429cccf33aaaebd7605deeebef0ae14",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-23T15:54:31.752383+00:00",
+    "title": "Python's zipapp: Build Executable Zip Applications",
+    "url": "https://realpython.com/python-zipapp/",
+    "url_hash": "8b9603d683a01de6ef9eb16cd7e97690",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-23T15:54:31.752383+00:00",
+    "title": "llm-anthropic 0.32",
+    "url": "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
+    "url_hash": "e855072725b47c786ef725e20c2463f9",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-23T15:54:31.752383+00:00",
+    "title": "asgi-gzip 0.4",
+    "url": "https://simonwillison.net/2026/Dec/22/asgi-gzip/",
+    "url_hash": "d25e6982c5beaa25701361c3b2fa74f6",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-23T15:54:31.752383+00:00",
+    "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+    "url": "https://github.com/erfanzar/inferrex",
+    "url_hash": "76f7493fededd6c38cf1b448419b075e",
+    "source_type": "hackernews",
+    "repo": "erfanzar/inferrex"
+  },
+  {
+    "pushed_at": "2026-12-23T15:54:31.752383+00:00",
+    "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
+    "url": "https://github.com/utmapp/UTM/releases/tag/v5.0.8",
+    "url_hash": "d6876f22ce70ce1137ad0cff076e68f2",
+    "source_type": "hackernews",
+    "repo": "utmapp/utm"
+  },
+  {
+    "pushed_at": "2026-12-23T15:54:31.752383+00:00",
+    "title": "Building The Spark: A Composable Particle System, Rebuilt for WebGPU",
+    "url": "https://tympanus.net/codrops/2026/12/22/the-spark/",
+    "url_hash": "3b4bf4d7fd7202d6bbcfaca8dd66c5fd",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-23T15:54:31.752383+00:00",
+    "title": "Providing Multiple Constructors in Your Python Classes",
+    "url": "https://realpython.com/python-multiple-constructors/",
+    "url_hash": "94157dddf3f58eef2d0b4836ce05f455",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-23T15:54:31.752383+00:00",
+    "title": "Quiz: Caching in Python Using the LRU Cache Strategy",
+    "url": "https://realpython.com/quizzes/lru-cache-python/",
+    "url_hash": "a007eafc6e208b7ffa31e3f86084faea",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-23T15:54:31.752383+00:00",
+    "title": "How to Build a Typosquatting Checker for Your Domain in Python",
+    "url": "https://www.freecodecamp.org/news/build-a-typosquatting-checker-in-python/",
+    "url_hash": "44c123e1d655b15af2243e2620f8f890",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-23T15:54:31.752383+00:00",
+    "title": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
+    "url": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/",
+    "url_hash": "9bd3c3e74a46336ae6b9e041e64416eb",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-23T15:54:31.752383+00:00",
+    "title": "datasette-export-database 0.3a3",
+    "url": "https://simonwillison.net/2026/Dec/22/datasette-export-database/",
+    "url_hash": "e3a23958035e3ed0e3e32c9625c194fc",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-23T15:54:31.752383+00:00",
+    "title": "Boost your subscription business with these 7 techniques.",
+    "url": "https://dev.to/salemevb/boost-your-subscription-business-with-these-7-techniques-4gpp",
+    "url_hash": "dafab58895428e02dbba04fd82895f14",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-23T15:54:31.752383+00:00",
+    "title": "How excellent user research can improve retention + 2 Case Studies.",
+    "url": "https://dev.to/salemevb/how-excellent-user-research-can-improve-retention-2-case-studies-21n8",
+    "url_hash": "b1a790690647b44856f95d96672e1ec9",
+    "source_type": "rss"
   }
 ]
