@@ -18880,5 +18880,145 @@
     "url": "https://dev.to/salemevb/how-excellent-user-research-can-improve-retention-2-case-studies-21n8",
     "url_hash": "b1a790690647b44856f95d96672e1ec9",
     "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-24T15:45:45.387774+00:00",
+    "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
+    "url": "https://www.fermionresearch.com/research/neutrino-2/",
+    "url_hash": "aa1fd3299a7e0c1bafe635683920ab2c",
+    "source_type": "hackernews"
+  },
+  {
+    "pushed_at": "2026-12-24T15:45:45.387774+00:00",
+    "title": "New Inkling Interaction Model",
+    "url": "https://thinkingmachines.ai/news/inkling-interaction/",
+    "url_hash": "43b8175ad7160082dc6a8b51c7cc112e",
+    "source_type": "hackernews"
+  },
+  {
+    "pushed_at": "2026-12-24T15:45:45.387774+00:00",
+    "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
+    "url": "https://devin.ai/blog/neon-vs-opus",
+    "url_hash": "96f427cfc47d81ac2e27b490fcc024e3",
+    "source_type": "hackernews"
+  },
+  {
+    "pushed_at": "2026-12-24T15:45:45.387774+00:00",
+    "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+    "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+    "url_hash": "68710be8896a8ceb1d6d22732f6bc189",
+    "source_type": "hackernews"
+  },
+  {
+    "pushed_at": "2026-12-24T15:45:45.387774+00:00",
+    "title": "Quiz: AI Agent Memory in Python: A Primer",
+    "url": "https://realpython.com/quizzes/ai-agent-memory/",
+    "url_hash": "26629127cf36bddadafcbfd68101b72f",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-24T15:45:45.387774+00:00",
+    "title": "How TypeScript 7.1 Makes Coding Agents Smarter",
+    "url": "https://www.freecodecamp.org/news/how-typescript-7-1-makes-coding-agents-smarter/",
+    "url_hash": "bcea5c73dd69b5a35eeec2a1a2fd8b63",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-24T15:45:45.387774+00:00",
+    "title": "Animating worlds",
+    "url": "https://openai.com/index/animating-worlds",
+    "url_hash": "b8db9f7af6da9bd5cddd509f7a0cf7fa",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-24T15:45:45.387774+00:00",
+    "title": "A Sonnet for Another Machine",
+    "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+    "url_hash": "77d701e99377f9e045635b63a408fb49",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-24T15:45:45.387774+00:00",
+    "title": "WARN Act and Your Tape Dispenser After a Layoff Notice",
+    "url": "https://dev.to/layoffatlas/warn-act-and-your-tape-dispenser-after-a-layoff-notice-2mnn",
+    "url_hash": "fe8a1c3dbce6ff084cc23c7e0f71161e",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-24T15:45:45.387774+00:00",
+    "title": "Rust 1.101.0",
+    "url": "https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/",
+    "url_hash": "fa28d86fd2be71f1067c0d36ebe6197b",
+    "source_type": "hackernews"
+  },
+  {
+    "pushed_at": "2026-12-24T15:45:45.387774+00:00",
+    "title": "New on the Creative Web: Webcam Kitesurfing, a GitHub Racetrack and a Font That Highlights Code",
+    "url": "https://tympanus.net/codrops/2026/12/23/new-on-the-creative-web-2/",
+    "url_hash": "b4c2829cf220fa667c03a9f64118d944",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-24T15:45:45.387774+00:00",
+    "title": "Quiz: Pydantic: Simplifying Data Validation in Python",
+    "url": "https://realpython.com/quizzes/python-pydantic/",
+    "url_hash": "d1095dbc8edde52ce5a7fc60cc5add10",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-24T15:45:45.387774+00:00",
+    "title": "Python Zip Imports: Distribute Modules and Packages Quickly",
+    "url": "https://realpython.com/python-zip-import/",
+    "url_hash": "df4485e0ce4e848f44d85908c7f334cb",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-24T15:45:45.387774+00:00",
+    "title": "Python's all(): Check Your Iterables for Truthiness",
+    "url": "https://realpython.com/python-all/",
+    "url_hash": "0a134e803915c7e2a120108687d2d76e",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-24T15:45:45.387774+00:00",
+    "title": "Prettify Your Data Structures With Pretty Print in Python",
+    "url": "https://realpython.com/python-pretty-print/",
+    "url_hash": "ec37c1eb2c5f9e1ed68cf002dd7fada4",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-24T15:45:45.387774+00:00",
+    "title": "Datasette Edit (Datasette Advent Day 23)",
+    "url": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
+    "url_hash": "b37935c6d9a193784ffa5d7c15b8d8af",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-24T15:45:45.387774+00:00",
+    "title": "Pricing strategy for beta-stage products.",
+    "url": "https://dev.to/salemevb/pricing-strategy-for-beta-stage-products-368m",
+    "url_hash": "3167a9246fcd204aab8c9699afa8a65b",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-24T15:45:45.387774+00:00",
+    "title": "Meta Glasses Banned in the Netherlands",
+    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602",
+    "url_hash": "b7590d66196ad8fbca03e74f99cbaaf9",
+    "source_type": "hackernews"
+  },
+  {
+    "pushed_at": "2026-12-24T15:45:45.387774+00:00",
+    "title": "Your first internship week: a developer’s survival guide",
+    "url": "https://dev.to/gradspur/your-first-internship-week-a-developers-survival-guide-49ko",
+    "url_hash": "23dc41ffcd623b060f8fab160848738b",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-24T15:45:45.387774+00:00",
+    "title": "How to Check If a UK Visa Sponsorship Job Offer Is Real — Before You Pay Anyone",
+    "url": "https://dev.to/sadaat_mubashar_25307f86f/how-to-check-if-a-uk-visa-sponsorship-job-offer-is-real-before-you-pay-anyone-12m1",
+    "url_hash": "2be9e718a98c784ed443862236e1ae91",
+    "source_type": "rss"
   }
 ]
