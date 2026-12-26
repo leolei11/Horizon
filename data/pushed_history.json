@@ -19160,5 +19160,147 @@
     "url": "https://dev.to/grillient/why-most-people-fail-system-design-interviews-from-the-interviewers-side-383n",
     "url_hash": "a818ecd0a9ed6f900631eae9a52d450d",
     "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-26T14:58:45.807991+00:00",
+    "title": "Inference Cooperative",
+    "url": "https://docs.inference.coop/",
+    "url_hash": "c39425ae7be4b6fda4e4fa09c8f14474",
+    "source_type": "hackernews"
+  },
+  {
+    "pushed_at": "2026-12-26T14:58:45.807991+00:00",
+    "title": "Simple CV: Clear Sections, No Clutter",
+    "url": "https://dev.to/worldcareershub/simple-cv-clear-sections-no-clutter-1ooa",
+    "url_hash": "95175a0cbdadd541d50b84358b857cab",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-26T14:58:45.807991+00:00",
+    "title": "Lebenslauf auf Englisch: Begriffe, die passen",
+    "url": "https://dev.to/worldcareershub/lebenslauf-auf-englisch-begriffe-die-passen-286a",
+    "url_hash": "9f7ff004e08fd9d1d4ba40c9e4ba0f16",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-26T14:58:45.807991+00:00",
+    "title": "FY2028 H-1B Wage-Weighted Lottery vs. O-1A and EB-2 NIW: What 2026 USCIS Appeals Show for Engineers",
+    "url": "https://dev.to/frontierresearch/fy2028-h-1b-wage-weighted-lottery-vs-o-1a-and-eb-2-niw-what-2026-uscis-appeals-show-for-engineers-5bnf",
+    "url_hash": "fffcc82ba834c3d0292737f34c1c40bd",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-26T14:58:45.807991+00:00",
+    "title": "Letter of Interest vs Cover Letter: Which One Fits",
+    "url": "https://dev.to/worldcareershub/letter-of-interest-vs-cover-letter-which-one-fits-hk9",
+    "url_hash": "c4247a0ff48ef94cf2e619ac98c6a419",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-26T14:58:45.807991+00:00",
+    "title": "Simpler, Faster, Alternative to Nix",
+    "url": "https://namios.dev/#",
+    "url_hash": "115335e545892bbee458f817789cba27",
+    "source_type": "hackernews"
+  },
+  {
+    "pushed_at": "2026-12-26T14:58:45.807991+00:00",
+    "title": "Show HN: Touch screens for Home Assistant – esphome / lvgl",
+    "url": "https://github.com/MaxGramser/homeassistant_espscreen",
+    "url_hash": "23e74189cc7eecdf0559064955cad733",
+    "source_type": "hackernews",
+    "repo": "maxgramser/homeassistant_espscreen"
+  },
+  {
+    "pushed_at": "2026-12-26T14:58:45.807991+00:00",
+    "title": "Build a JavaScript Front End for a Flask API",
+    "url": "https://realpython.com/flask-javascript-frontend-for-rest-api/",
+    "url_hash": "aea12ad71b4e7ada970ec5f824641306",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-26T14:58:45.807991+00:00",
+    "title": "How to Move a Django Model to Another App",
+    "url": "https://realpython.com/move-django-model/",
+    "url_hash": "47b4b176559ac112401e74e2d062b689",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-26T14:58:45.807991+00:00",
+    "title": "Python Stacks, Queues, and Priority Queues in Practice",
+    "url": "https://realpython.com/queue-in-python/",
+    "url_hash": "a250ca83231a1a7536ee766c57f0c755",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-26T14:58:45.807991+00:00",
+    "title": "Python's Magic Methods: Leverage Their Power in Your Classes",
+    "url": "https://realpython.com/python-magic-methods/",
+    "url_hash": "dbe3db55c8ac0154f13038031fadd770",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-26T14:58:45.807991+00:00",
+    "title": "datasette-sparklines 0.1",
+    "url": "https://simonwillison.net/2026/Dec/25/datasette-sparklines/",
+    "url_hash": "5beb732e143b1f51bc4c3f6ee20f113e",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-26T14:58:45.807991+00:00",
+    "title": "I built a free System Design roadmap with 2,251 topics — here's the order that actually works",
+    "url": "https://dev.to/anil_kumar_giduthuri/i-built-a-free-system-design-roadmap-with-2251-topics-heres-the-order-that-actually-works-49m3",
+    "url_hash": "a23d495a0d210c1ee04e657bb66b2d19",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-26T14:58:45.807991+00:00",
+    "title": "Honest Client Updates",
+    "url": "https://dev.to/st_hint_36b05086b9a7519b0/honest-client-updates-40mj",
+    "url_hash": "3f0772ae3b82b49b0b8d1fd7487b2298",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-26T14:58:45.807991+00:00",
+    "title": "Quiz: Python Bindings: Calling C or C++ From Python",
+    "url": "https://realpython.com/quizzes/python-bindings-overview/",
+    "url_hash": "e7ebde296940c1d3431f8737109082ac",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-26T14:58:45.807991+00:00",
+    "title": "C-Portify: USB-B to USB-C conversion kit",
+    "url": "https://github.com/1c3d1v3r/C-Portify",
+    "url_hash": "4735e6a452ffe7ada9c57831df5e01cd",
+    "source_type": "hackernews",
+    "repo": "1c3d1v3r/c-portify"
+  },
+  {
+    "pushed_at": "2026-12-26T14:58:45.807991+00:00",
+    "title": "How to Format Floats Within F-Strings in Python",
+    "url": "https://realpython.com/how-to-python-f-string-format-float/",
+    "url_hash": "40bb5bff14f98f0ba635eef916cb5a34",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-26T14:58:45.807991+00:00",
+    "title": "Kimi K3.2 Flash Draws a Python Reading a Book",
+    "url": "https://realpython.com/ai-benchmark-kimi-k3-2-flash/",
+    "url_hash": "12400563de3d32ebcc3c0ff442c16cf8",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-26T14:58:45.807991+00:00",
+    "title": "\"No one here is writing code anymore\": what replaces typing as the core engineering skill",
+    "url": "https://dev.to/tahoehokie/no-one-here-is-writing-code-anymore-what-replaces-typing-as-the-core-engineering-skill-54im",
+    "url_hash": "a4396671d9721ef5163e085897adaf7c",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-26T14:58:45.807991+00:00",
+    "title": "Jobs in Germany: Language, Visa and Contracts",
+    "url": "https://dev.to/worldcareershub/jobs-in-germany-language-visa-and-contracts-5f22",
+    "url_hash": "43b408f2ea167fd0c7bbc87cd4cf33c1",
+    "source_type": "rss"
   }
 ]
