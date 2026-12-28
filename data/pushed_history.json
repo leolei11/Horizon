@@ -19442,5 +19442,146 @@
     "url": "https://realpython.com/quizzes/simpy-simulating-with-python/",
     "url_hash": "4b33e861f3b771feba0b731e461ed305",
     "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-28T19:07:43.530499+00:00",
+    "title": "FastAPI now supports MCP (powered by FastMCP)",
+    "url": "https://fastapi.tiangolo.com/tutorial/mcp/",
+    "url_hash": "596a59aaa027a8f83d9f1f784ce99074",
+    "source_type": "hackernews"
+  },
+  {
+    "pushed_at": "2026-12-28T19:07:43.530499+00:00",
+    "title": "SomebodyGPT – Humans Replace AI",
+    "url": "https://somebodygpt.com/",
+    "url_hash": "8bb9247bad8cd48226952741cf9fde5f",
+    "source_type": "hackernews"
+  },
+  {
+    "pushed_at": "2026-12-28T19:07:43.530499+00:00",
+    "title": "Everyone Can Generate Code Now. So What Makes a Junior Developer Worth Hiring in 2027?",
+    "url": "https://dev.to/sayed_risat/everyone-can-generate-code-now-so-what-makes-a-junior-developer-worth-hiring-in-2027-2bod",
+    "url_hash": "ade5d4cd422b30d217519e039c1bf4aa",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-28T19:07:43.530499+00:00",
+    "title": "The Year-4 RSU Cliff and Year-1 Offer Math: Why Engineers Leave $40k+ on the Table",
+    "url": "https://dev.to/juanimarchese/the-year-4-rsu-cliff-and-year-1-offer-math-why-engineers-leave-40k-on-the-table-4mb1",
+    "url_hash": "c934bd211f2dafe72caedee8621c4d37",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-28T19:07:43.530499+00:00",
+    "title": "Gyurareru Meaning: Japan's AI Word of the Year. Copilot Cut Tech Hiring 29%",
+    "url": "https://dev.to/alanwest/gyurareru-meaning-japans-ai-word-of-the-year-copilot-cut-tech-hiring-29-4ddn",
+    "url_hash": "eb21d8978538e3b02443e1eae90015f2",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-28T19:07:43.530499+00:00",
+    "title": "Best HackerRank Alternatives for Hiring: How to Evaluate Engineers in the AI Era",
+    "url": "https://dev.to/abhinav_bajpai/best-hackerrank-alternatives-for-hiring-how-to-evaluate-engineers-in-the-ai-era-44o8",
+    "url_hash": "8025d07502f1f62324f9876b89af40d9",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-28T19:07:43.530499+00:00",
+    "title": "AI Skills Employers Want in 2027: 7 to Learn First, With a Proof Task Each",
+    "url": "https://dev.to/dinesh_ai_academy/ai-skills-employers-want-in-2027-7-to-learn-first-with-a-proof-task-each-4o07",
+    "url_hash": "15d2bd53e024fc7f03b969be4ce81e2a",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-28T19:07:43.530499+00:00",
+    "title": "Nuevo examen AWS Certified Developer – Associate (DVA-C03): qué cambió en diciembre y cómo estudiarlo desde México",
+    "url": "https://dev.to/cloudmasteritmx/nuevo-examen-aws-certified-developer-associate-dva-c03-que-cambio-en-diciembre-y-como-18le",
+    "url_hash": "5cf215b98c00f20e40ec6d2cbbb18c94",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-28T19:07:43.530499+00:00",
+    "title": "Claymation with Three.js",
+    "url": "https://github.com/fournarin/claymation",
+    "url_hash": "b40cecab82c4f7b8313116d1496c211a",
+    "source_type": "hackernews",
+    "repo": "fournarin/claymation"
+  },
+  {
+    "pushed_at": "2026-12-28T19:07:43.530499+00:00",
+    "title": "How Meta’s Andromeda Evaluates More Than a Billion Ads per Second",
+    "url": "https://blog.bytebytego.com/p/how-metas-andromeda-evaluates-more",
+    "url_hash": "7ee753f415b1036204486de6c3675691",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-28T19:07:43.530499+00:00",
+    "title": "Build Conway's Game of Life With Python",
+    "url": "https://realpython.com/conway-game-of-life-python/",
+    "url_hash": "1b0e18845940818b6c90ddc4d8fbd4de",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-28T19:07:43.530499+00:00",
+    "title": "Python and TOML: Read, Write, and Configure With tomllib",
+    "url": "https://realpython.com/python-toml/",
+    "url_hash": "0822df9c12a676139a19fdeb075389c6",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-28T19:07:43.530499+00:00",
+    "title": "Image Processing With the Python Pillow Library",
+    "url": "https://realpython.com/image-processing-with-the-python-pillow-library/",
+    "url_hash": "8b14878449157bd06ef955a49077d686",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-28T19:07:43.530499+00:00",
+    "title": "How to Write an Installable Django App",
+    "url": "https://realpython.com/installable-django-app/",
+    "url_hash": "e005365053a58357f370a3c535c853d3",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-28T19:07:43.530499+00:00",
+    "title": "Build a Maze Solver in Python Using Graphs",
+    "url": "https://realpython.com/python-maze-solver/",
+    "url_hash": "328b160198aea129ac5c8bfaa944605c",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-28T19:07:43.530499+00:00",
+    "title": "Quiz: Full Stack Python: Why JavaScript Is Worth Learning",
+    "url": "https://realpython.com/quizzes/full-stack-python/",
+    "url_hash": "be6469b2f09319cf6ad59fdd01ea3014",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-28T19:07:43.530499+00:00",
+    "title": "Freelancer Tax Guide for 2026: What Developers and Gig Workers Need to Know Before Filing in 2027",
+    "url": "https://dev.to/taxdoggy_support/freelancer-tax-guide-for-2026-what-developers-and-gig-workers-need-to-know-before-filing-in-2027-3mkk",
+    "url_hash": "8705e4d7304b5327b6643922c5657558",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-28T19:07:43.530499+00:00",
+    "title": "Python's raise: Effectively Raising Exceptions in Your Code",
+    "url": "https://realpython.com/python-raise-exception/",
+    "url_hash": "5f5f5a31bd1983f7d608f52697a37771",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-28T19:07:43.530499+00:00",
+    "title": "Fast Forward: The Extraordinary Story of FFmpeg and the People Behind It",
+    "url": "https://tympanus.net/codrops/2026/12/28/ffmpeg-history/",
+    "url_hash": "78e02da6d3bc9753d43bc9129b8f58de",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-28T19:07:43.530499+00:00",
+    "title": "How to Read User Input From the Keyboard in Python",
+    "url": "https://realpython.com/python-keyboard-input/",
+    "url_hash": "a5388b6eb67547e7423ad5adae5c771e",
+    "source_type": "rss"
   }
 ]
