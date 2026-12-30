@@ -19724,5 +19724,146 @@
     "url": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm",
     "url_hash": "b476f39c8c4729da234c7953f02ebd6d",
     "source_type": "hackernews"
+  },
+  {
+    "pushed_at": "2026-12-30T16:45:10.684569+00:00",
+    "title": "A 26-year-old glibc bug that gives you root without a password",
+    "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+    "url_hash": "c9b34351c5439b20efced6c28c792cd6",
+    "source_type": "hackernews"
+  },
+  {
+    "pushed_at": "2026-12-30T16:45:10.684569+00:00",
+    "title": "Unauthorized exfiltration from a testing environment",
+    "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+    "url_hash": "b7ffc1750c0242a5f36c3c1e9e60e7db",
+    "source_type": "hackernews"
+  },
+  {
+    "pushed_at": "2026-12-30T16:45:10.684569+00:00",
+    "title": "Python's doctest: Document and Test Your Code at Once",
+    "url": "https://realpython.com/python-doctest/",
+    "url_hash": "5c68e64f01756a836349975b595e973d",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-30T16:45:10.684569+00:00",
+    "title": "Jarvis",
+    "url": "https://simonwillison.net/2026/Dec/30/jarvis/",
+    "url_hash": "8c096a40190b554ecf59fec203649753",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-30T16:45:10.684569+00:00",
+    "title": "Quoting Amos Wenger",
+    "url": "https://simonwillison.net/2026/Dec/30/amos-wenger/",
+    "url_hash": "a03790c3e1dbf02b41d511069264110e",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-30T16:45:10.684569+00:00",
+    "title": "Datasette video advent calendar retrospective",
+    "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
+    "url_hash": "90ceb7319fa0da6a5f75b08d37b66bc0",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-30T16:45:10.684569+00:00",
+    "title": "Remote Jobs by Tech Stack: Match Listings to Your Skills Across Four Job Feeds",
+    "url": "https://dev.to/cobaltfern/remote-jobs-by-tech-stack-match-listings-to-your-skills-across-four-job-feeds-2c87",
+    "url_hash": "eb74cc658f04c210f7b23350888a31c2",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-30T16:45:10.684569+00:00",
+    "title": "We stopped reading resumes first. Hiring got better.",
+    "url": "https://dev.to/interviewengine/we-stopped-reading-resumes-first-hiring-got-better-1hl7",
+    "url_hash": "967fc2c2cc3bc80bae91d733c04c7eab",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-30T16:45:10.684569+00:00",
+    "title": "6 SQL Traps That Sink Data Analyst Interviews (With Examples)",
+    "url": "https://dev.to/dataailab/6-sql-traps-that-sink-data-analyst-interviews-with-examples-3ilm",
+    "url_hash": "91dc98dd623731413fb03558a4d89b68",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-30T16:45:10.684569+00:00",
+    "title": "Stop Your AI Meeting Summary Inventing Action Items: A 5-Line Brief",
+    "url": "https://dev.to/elvin_ling/stop-your-ai-meeting-summary-inventing-action-items-a-5-line-brief-4ilj",
+    "url_hash": "300fee2b09128f3061a19ca424b27be9",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-30T16:45:10.684569+00:00",
+    "title": "Anansi: Infinitely extensible web browser, keyboard+mouse-driven, hackable Lisp",
+    "url": "https://github.com/jjba23/anansi",
+    "url_hash": "982a4495c234e3d52d6581ab11925a76",
+    "source_type": "hackernews",
+    "repo": "jjba23/anansi"
+  },
+  {
+    "pushed_at": "2026-12-30T16:45:10.684569+00:00",
+    "title": "New on the Creative Web: Blender to the Web, a Motion-First Astro Starter and a Font That Highlights Code",
+    "url": "https://tympanus.net/codrops/2026/12/30/new-on-the-creative-web-3/",
+    "url_hash": "0b8cba72751a057c96add52482fa6664",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-30T16:45:10.684569+00:00",
+    "title": "How DoorDash Uses a Transformer to Decide Which Stores We See First",
+    "url": "https://blog.bytebytego.com/p/how-doordash-uses-a-transformer-to",
+    "url_hash": "81ab600e23e840320dbd9a35ae8eabc5",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-30T16:45:10.684569+00:00",
+    "title": "You Watched 40 Hours of Tutorials. You Still Can't Build Anything 🎓",
+    "url": "https://dev.to/aheadkit/you-watched-40-hours-of-tutorials-you-still-cant-build-anything-2hf8",
+    "url_hash": "7538c4a5d6df5b9d00a136b5532cc376",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-30T16:45:10.684569+00:00",
+    "title": "How to Learn Cyber Security From Scratch: A Complete 2027 Roadmap",
+    "url": "https://dev.to/marioghae_victor_73b07b5d/how-to-learn-cyber-security-from-scratch-a-complete-2027-roadmap-1jhh",
+    "url_hash": "a4842cd420cedd425882fc43464f1f30",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-30T16:45:10.684569+00:00",
+    "title": "Avadhesh Singh: who I am and what I’m building as 2026 ends",
+    "url": "https://dev.to/avadhesh_singh/avadhesh-singh-who-i-am-and-what-im-building-as-2026-ends-285m",
+    "url_hash": "7cbc5bb3f9dcff75524d1587ed453665",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-30T16:45:10.684569+00:00",
+    "title": "Python's assert: Debug and Test Your Code Like a Pro",
+    "url": "https://realpython.com/python-assert-statement/",
+    "url_hash": "7e6c5961248e62b00da30691b41b0e38",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-30T16:45:10.684569+00:00",
+    "title": "Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]",
+    "url": "https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color",
+    "url_hash": "1a3b83a5ca7e15a33f55dd60d95e124b",
+    "source_type": "hackernews"
+  },
+  {
+    "pushed_at": "2026-12-30T16:45:10.684569+00:00",
+    "title": "Tonami Komuro ’26: A Portfolio You Enter Through a Wall",
+    "url": "https://tympanus.net/codrops/2026/12/30/tonami-komuro-portfolio/",
+    "url_hash": "d811224160e6d713d68eea6ee4cd4ab6",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-30T16:45:10.684569+00:00",
+    "title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
+    "url": "https://news.ycombinator.com/item?id=51090202",
+    "url_hash": "d9d2417211e2003e792effa47793f54c",
+    "source_type": "hackernews"
   }
 ]
