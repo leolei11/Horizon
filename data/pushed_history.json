@@ -19865,5 +19865,146 @@
     "url": "https://news.ycombinator.com/item?id=51090202",
     "url_hash": "d9d2417211e2003e792effa47793f54c",
     "source_type": "hackernews"
+  },
+  {
+    "pushed_at": "2026-12-31T16:30:55.763981+00:00",
+    "title": "ChatGPT Desktop uploads local code with training and analytics off",
+    "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+    "url_hash": "db686679e2f98fa86885014f075aa98b",
+    "source_type": "hackernews"
+  },
+  {
+    "pushed_at": "2026-12-31T16:30:55.763981+00:00",
+    "title": "Performance Prompts",
+    "url": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
+    "url_hash": "c2bb472e8c0b924b7a9938992f55d319",
+    "source_type": "hackernews"
+  },
+  {
+    "pushed_at": "2026-12-31T16:30:55.763981+00:00",
+    "title": "Kimi 3.2 Flash (332B)",
+    "url": "https://twitter.com/casper_hansen_/status/2138353458055131327",
+    "url_hash": "82dc1506448f77f3189151beb079f254",
+    "source_type": "hackernews"
+  },
+  {
+    "pushed_at": "2026-12-31T16:30:55.763981+00:00",
+    "title": "How to Integrate Local LLMs With Ollama and Python",
+    "url": "https://realpython.com/ollama-python/",
+    "url_hash": "d2a0fbc0e6f4590e780a490b745b8760",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-31T16:30:55.763981+00:00",
+    "title": "How to build a freelance portfolio website that gets clients",
+    "url": "https://dev.to/revercue/how-to-build-a-freelance-portfolio-website-that-gets-clients-2iad",
+    "url_hash": "7dc61a9dd8980f1788e43b44105c0851",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-31T16:30:55.763981+00:00",
+    "title": "My 2027 Goal Is the First $100 — Earned in Public, With an AI Agent Doing the Legwork",
+    "url": "https://dev.to/dddkingxdd/my-2027-goal-is-the-first-100-earned-in-public-with-an-ai-agent-doing-the-legwork-2ap3",
+    "url_hash": "b0879d1ea1429c3deb8ff26e4af83fd4",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-31T16:30:55.763981+00:00",
+    "title": "Show HN: Picgrep – ripgrep for images: cat{2} on sofa -dog, OCR, CLIP",
+    "url": "https://github.com/sunmodza/picgrep",
+    "url_hash": "cd0de28b8383f16709b07783ac6b5c9e",
+    "source_type": "hackernews",
+    "repo": "sunmodza/picgrep"
+  },
+  {
+    "pushed_at": "2026-12-31T16:30:55.763981+00:00",
+    "title": "Computer, Please",
+    "url": "https://computerplease.dev/",
+    "url_hash": "14f299ff019bb4005c75ca4ee51bc6f9",
+    "source_type": "hackernews"
+  },
+  {
+    "pushed_at": "2026-12-31T16:30:55.763981+00:00",
+    "title": "Bypassing the GIL for Parallel Processing in Python",
+    "url": "https://realpython.com/python-parallel-processing/",
+    "url_hash": "dd50166ce337a456cb086d8ee336ca57",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-31T16:30:55.763981+00:00",
+    "title": "Enhance Your Flask Web Project With a Database",
+    "url": "https://realpython.com/flask-database/",
+    "url_hash": "2d236eeeec3162e9e869622c4e961b98",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-31T16:30:55.763981+00:00",
+    "title": "Ten Posts, Zero Sales: What My First Two Weeks of Building in Public Actually Taught Me",
+    "url": "https://dev.to/laidely/ten-posts-zero-sales-what-my-first-two-weeks-of-building-in-public-actually-taught-me-35kj",
+    "url_hash": "6ad173ab16f022b2b7895c37da870367",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-31T16:30:55.763981+00:00",
+    "title": "How to set boundaries with freelance clients without sounding rude",
+    "url": "https://dev.to/revercue/how-to-set-boundaries-with-freelance-clients-without-sounding-rude-1oja",
+    "url_hash": "2b5a60365ea4df7922537636c8ba8ceb",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-31T16:30:55.763981+00:00",
+    "title": "How to say no to free extra work without losing the client",
+    "url": "https://dev.to/revercue/how-to-say-no-to-free-extra-work-without-losing-the-client-48mk",
+    "url_hash": "dae4ce0ff99ac4a1d9e5097de9099bcc",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-31T16:30:55.763981+00:00",
+    "title": "My 2027 goals: TypeScript, real LLM pipelines, and one side project that finally ships",
+    "url": "https://dev.to/mxnxsh/my-2027-goals-typescript-real-llm-pipelines-and-one-side-project-that-finally-ships-3noa",
+    "url_hash": "6c51f4c2064b2ee37e56d98cf929e272",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-31T16:30:55.763981+00:00",
+    "title": "My 2027 Stack Is Boring on Purpose. Boring Is the Point 🗓️",
+    "url": "https://dev.to/aheadkit/my-2027-stack-is-boring-on-purpose-boring-is-the-point-1i07",
+    "url_hash": "8e8c5859290c40c59478295536bc76a1",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-31T16:30:55.763981+00:00",
+    "title": "My 2026 Stats: 0.83% False-Positive Rate, 18 Failed Solvers, and 0 Paid Users (My 2027 Goals)",
+    "url": "https://dev.to/raja_rajak/my-2026-stats-083-false-positive-rate-18-failed-solvers-and-0-paid-users-my-2027-goals-1kp9",
+    "url_hash": "b8089dd0a87fca022d3c8bb2cf74036d",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-31T16:30:55.763981+00:00",
+    "title": "Wood Between Studio's 2027 Goals: Smaller Tools, Deeper Craft, Zero Subscriptions",
+    "url": "https://dev.to/woodbetweenstudio/wood-between-studios-2027-goals-smaller-tools-deeper-craft-zero-subscriptions-56lp",
+    "url_hash": "a3aa99fc3c2c7d53da70fbe0cfea72c9",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-31T16:30:55.763981+00:00",
+    "title": "Python Packages: Five Real Python Favorites",
+    "url": "https://realpython.com/python-packages/",
+    "url_hash": "a00aa0a59ad8b969a438beff98bf646c",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-31T16:30:55.763981+00:00",
+    "title": "Create and Modify PDF Files in Python",
+    "url": "https://realpython.com/creating-modifying-pdf/",
+    "url_hash": "5d35833157560a50c89dcd49a4314f8c",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2026-12-31T16:30:55.763981+00:00",
+    "title": "Efficient String Concatenation in Python",
+    "url": "https://realpython.com/python-string-concatenation/",
+    "url_hash": "ed31c872e301d7c61c32d775fdcfd2b5",
+    "source_type": "rss"
   }
 ]
