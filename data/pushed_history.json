@@ -20006,5 +20006,147 @@
     "url": "https://realpython.com/python-string-concatenation/",
     "url_hash": "ed31c872e301d7c61c32d775fdcfd2b5",
     "source_type": "rss"
+  },
+  {
+    "pushed_at": "2027-01-01T16:45:37.776152+00:00",
+    "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+    "url": "https://github.com/openai/codex/issues/71902",
+    "url_hash": "a1c0dc4d478480fd58cc90f8826bcc91",
+    "source_type": "hackernews",
+    "repo": "openai/codex"
+  },
+  {
+    "pushed_at": "2027-01-01T16:45:37.776152+00:00",
+    "title": "GitHub Copilot: Fly With Python at the Speed of Thought",
+    "url": "https://realpython.com/github-copilot-python/",
+    "url_hash": "fbc71e36b1aa465fceda067c9e98e59b",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2027-01-01T16:45:37.776152+00:00",
+    "title": "Quiz: Pydantic AI: Build Type-Safe LLM Agents in Python",
+    "url": "https://realpython.com/quizzes/pydantic-ai/",
+    "url_hash": "6456165f5089f9d11452114c3a84c02c",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2027-01-01T16:45:37.776152+00:00",
+    "title": "Landsight now searches LinkedIn: Adding the LinkedIn Jobs API to a real app",
+    "url": "https://dev.to/serpapi/landsight-now-searches-linkedin-adding-the-linkedin-jobs-api-to-a-real-app-3302",
+    "url_hash": "c0c04786ce469729a39b3c31482b888f",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2027-01-01T16:45:37.776152+00:00",
+    "title": "Using AI in Hiring Without Losing the Human Touch",
+    "url": "https://dev.to/shaon_shahnewaz/using-ai-in-hiring-without-losing-the-human-touch-2ol3",
+    "url_hash": "7d9719c68ce5c522eb861c3bfac18633",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2027-01-01T16:45:37.776152+00:00",
+    "title": "Will AI replace software engineers? What the 2026 data says",
+    "url": "https://dev.to/rizukirr/will-ai-replace-software-engineers-what-the-2026-data-says-1kc2",
+    "url_hash": "791a1983873692c4a0136b60ab4c33b1",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2027-01-01T16:45:37.776152+00:00",
+    "title": "A Solo Creator's Friday Shutdown: 20 Minutes That Save Monday",
+    "url": "https://dev.to/axenvault/a-solo-creators-friday-shutdown-20-minutes-that-save-monday-2hab",
+    "url_hash": "7b1b392a0b917b13a5565f09addc58fa",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2027-01-01T16:45:37.776152+00:00",
+    "title": "localhost has automatic subdomains",
+    "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+    "url_hash": "a610f9b29ed23347d19dd507326175dd",
+    "source_type": "hackernews"
+  },
+  {
+    "pushed_at": "2027-01-01T16:45:37.776152+00:00",
+    "title": "Build a Tic-Tac-Toe Game Engine With an AI Player in Python",
+    "url": "https://realpython.com/tic-tac-toe-ai-python/",
+    "url_hash": "a2942cfc3ee470d66d1ea15682bea627",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2027-01-01T16:45:37.776152+00:00",
+    "title": "What Are Python Wheels and Why Should You Care?",
+    "url": "https://realpython.com/python-wheels/",
+    "url_hash": "174dcab67a56e564feda24a5f9c8fabe",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2027-01-01T16:45:37.776152+00:00",
+    "title": "Quiz: Three Ways of Storing and Accessing Lots of Images in Python",
+    "url": "https://realpython.com/quizzes/storing-images-in-python/",
+    "url_hash": "c0f15fd9ed3995004d97745a6b697c99",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2027-01-01T16:45:37.776152+00:00",
+    "title": "How to Write to a File in Go and When to Use Each Approach",
+    "url": "https://www.freecodecamp.org/news/how-to-write-to-a-file-in-go-and-when-to-use-each-approach/",
+    "url_hash": "33d36bcecfcf2927c0b5ea6fab89894e",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2027-01-01T16:45:37.776152+00:00",
+    "title": "unkernel",
+    "url": "https://simonwillison.net/2026/Dec/31/unkernel/",
+    "url_hash": "d23e062608071751fe904489f489dd7e",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2027-01-01T16:45:37.776152+00:00",
+    "title": "Two people give you the same correct answer. What do you ask next?",
+    "url": "https://dev.to/surajh/two-people-give-you-the-same-correct-answer-what-do-you-ask-next-36jc",
+    "url_hash": "84e33de682ea65dbd087e17f9838151b",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2027-01-01T16:45:37.776152+00:00",
+    "title": "Model-View-Controller (MVC) in Python Web Apps: Explained With Lego",
+    "url": "https://realpython.com/lego-model-view-controller-python/",
+    "url_hash": "ccfbd2c0d83090566b6cb9c6f5d42b4e",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2027-01-01T16:45:37.776152+00:00",
+    "title": "Quiz: Python 3.14: Template Strings (T-Strings)",
+    "url": "https://realpython.com/quizzes/python-t-strings/",
+    "url_hash": "d88ff3605a97edf976c51e5e3c312cdc",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2027-01-01T16:45:37.776152+00:00",
+    "title": "How I went from zero to 160+ merged PRs: Open Source Journey",
+    "url": "https://dev.to/soumya_chk/how-i-went-from-zero-to-160-merged-prs-open-source-journey-11md",
+    "url_hash": "4588d95032c02c7cf3f4bba15295c82b",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2027-01-01T16:45:37.776152+00:00",
+    "title": "Why Is It Important to Close Files in Python?",
+    "url": "https://realpython.com/why-close-file-python/",
+    "url_hash": "e47de4f2a95ed805622ac26ed874fbd7",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2027-01-01T16:45:37.776152+00:00",
+    "title": "How to Build a Spin the Wheel App with HTML, CSS, and JavaScript",
+    "url": "https://www.freecodecamp.org/news/build-a-spin-the-wheel-app-with-html-css-and-javascript/",
+    "url_hash": "97db47e52f09defc582ca1c0a5388592",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2027-01-01T16:45:37.776152+00:00",
+    "title": "Show HN: Plan all 12 months on one screen like a wall calendar, no scrolling",
+    "url": "https://github.com/ianchitdas/Cadence",
+    "url_hash": "4355f85a6983ba5eda69c242d15ea5b6",
+    "source_type": "hackernews",
+    "repo": "ianchitdas/cadence"
   }
 ]
