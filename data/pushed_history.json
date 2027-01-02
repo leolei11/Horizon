@@ -20148,5 +20148,145 @@
     "url_hash": "4355f85a6983ba5eda69c242d15ea5b6",
     "source_type": "hackernews",
     "repo": "ianchitdas/cadence"
+  },
+  {
+    "pushed_at": "2027-01-02T15:26:24.081596+00:00",
+    "title": "3D cutaway of the USS Enterprise (NCC-1701-D)",
+    "url": "https://42-decks.vercel.app/",
+    "url_hash": "a836dde028fbb81b53042a994da5558e",
+    "source_type": "hackernews"
+  },
+  {
+    "pushed_at": "2027-01-02T15:26:24.081596+00:00",
+    "title": "Maple Mono 8: open-source rounded monospace font with variable weight",
+    "url": "https://font.subf.dev/?v=8",
+    "url_hash": "0a47978ebbe335eeafc76b77586a25cd",
+    "source_type": "hackernews"
+  },
+  {
+    "pushed_at": "2027-01-02T15:26:24.081596+00:00",
+    "title": "Ask HN: What tools are you using to avoid AI lock in?",
+    "url": "https://news.ycombinator.com/item?id=51147014",
+    "url_hash": "0107222dcb7012dff36173225bd9207f",
+    "source_type": "hackernews"
+  },
+  {
+    "pushed_at": "2027-01-02T15:26:24.081596+00:00",
+    "title": "2026 in LLMs: The year of tools in a loop",
+    "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+    "url_hash": "70dedbac53279c99aaefcc6cbd429b33",
+    "source_type": "hackernews"
+  },
+  {
+    "pushed_at": "2027-01-02T15:26:24.081596+00:00",
+    "title": "TRELLIS.3",
+    "url": "https://microsoft.github.io/TRELLIS.3/",
+    "url_hash": "f66f5f8f256f085d540328e3467c2f71",
+    "source_type": "hackernews"
+  },
+  {
+    "pushed_at": "2027-01-02T15:26:24.081596+00:00",
+    "title": "What if the bottleneck is software demand, not supply?",
+    "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
+    "url_hash": "e10387a4aad20374d69187e738f338fe",
+    "source_type": "hackernews"
+  },
+  {
+    "pushed_at": "2027-01-02T15:26:24.081596+00:00",
+    "title": "River-1-Base: 2.66T-parameter open-weight model",
+    "url": "https://river.ai/river-1-base",
+    "url_hash": "dffbcd69ed014293aa7db3f14ddaf52a",
+    "source_type": "hackernews"
+  },
+  {
+    "pushed_at": "2027-01-02T15:26:24.081596+00:00",
+    "title": "The Terminal: First Steps and Useful Commands for Python Developers",
+    "url": "https://realpython.com/terminal-commands/",
+    "url_hash": "e4337802fd97ce9768681056e44a2f7f",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2027-01-02T15:26:24.081596+00:00",
+    "title": "Securely Deploy a Django App With Gunicorn, Nginx, & HTTPS",
+    "url": "https://realpython.com/django-nginx-gunicorn/",
+    "url_hash": "571d8ac86f4118ba5a744101759ce350",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2027-01-02T15:26:24.081596+00:00",
+    "title": "How to Check if a Python String Contains a Substring",
+    "url": "https://realpython.com/python-string-contains-substring/",
+    "url_hash": "02e8df9feb0b710dd2d471a2d434007e",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2027-01-02T15:26:24.081596+00:00",
+    "title": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
+    "url": "https://ooopsie.dev/",
+    "url_hash": "a23f1dbde2426267b64554b25fcff901",
+    "source_type": "hackernews"
+  },
+  {
+    "pushed_at": "2027-01-02T15:26:24.081596+00:00",
+    "title": "ChatterBot: Build a Chatbot With Python",
+    "url": "https://realpython.com/build-a-chatbot-python-chatterbot/",
+    "url_hash": "32d5e506a283b3119dbb828b5d2fcd5b",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2027-01-02T15:26:24.081596+00:00",
+    "title": "Reading and Writing WAV Files in Python",
+    "url": "https://realpython.com/python-wav-files/",
+    "url_hash": "4d2f00b0ce5e957803ae01646da1dcaa",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2027-01-02T15:26:24.081596+00:00",
+    "title": "Serialize Your Data With Python",
+    "url": "https://realpython.com/python-serialize-data/",
+    "url_hash": "455da0d2f0c9ad74a75aa049cf37eb20",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2027-01-02T15:26:24.081596+00:00",
+    "title": "Key lessons building a SaaS Product to $210K MRR from $0 in 5 Months",
+    "url": "https://dev.to/salemevb/key-lessons-building-a-saas-product-to-210k-mrr-from-0-in-5-months-di7",
+    "url_hash": "6d3e6cd7c9e608db6227b0649f872e9c",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2027-01-02T15:26:24.081596+00:00",
+    "title": "How you can find Product Market Fit",
+    "url": "https://dev.to/salemevb/how-you-can-find-product-market-fit-lc9",
+    "url_hash": "980a2f944d5d1387a2183dce70cf819a",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2027-01-02T15:26:24.081596+00:00",
+    "title": "Senior and staff show up in nearly half of SRE titles",
+    "url": "https://dev.to/sarah_m/senior-and-staff-show-up-in-nearly-half-of-sre-titles-2n58",
+    "url_hash": "6870891c0643e99b560fa1a81dc9ce18",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2027-01-02T15:26:24.081596+00:00",
+    "title": "Grok 5 and River-1-Base",
+    "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+    "url_hash": "d1e01d9ca8a0de48725f81a0dcefa38b",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2027-01-02T15:26:24.081596+00:00",
+    "title": "Where to Find Tech Internships This Summer (Jan 2)",
+    "url": "https://dev.to/crackr/where-to-find-tech-internships-this-summer-jan-2-1g1d",
+    "url_hash": "0fe7bd69ec00704042c4c71f7cef9ea2",
+    "source_type": "rss"
+  },
+  {
+    "pushed_at": "2027-01-02T15:26:24.081596+00:00",
+    "title": "TOP 5 certificações AWS 2027: ranking em português",
+    "url": "https://dev.to/cloudmasteritbrasil/top-5-certificacoes-aws-2027-ranking-em-portugues-5156",
+    "url_hash": "513d0b088a2e5d1fc8e0479f15f1054f",
+    "source_type": "rss"
   }
 ]
